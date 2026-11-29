@@ -43023,26 +43023,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "lever-titanelectric-ga",
     "name": "Titanelectric Ga",
     "category": "公开招聘企业",
@@ -43050,6 +43030,46 @@
     "official": "https://jobs.lever.co/titanelectric-ga",
     "ats": "lever",
     "board": "titanelectric-ga",
+    "discovered": true
+  },
+  {
+    "id": "ashby-rogerhealthcare",
+    "name": "Rogerhealthcare",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/rogerhealthcare",
+    "ats": "ashby",
+    "board": "rogerhealthcare",
+    "discovered": true
+  },
+  {
+    "id": "lever-arcadia",
+    "name": "Arcadia",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/arcadia",
+    "ats": "lever",
+    "board": "arcadia",
+    "discovered": true
+  },
+  {
+    "id": "lever-ataccama",
+    "name": "Ataccama",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/ataccama",
+    "ats": "lever",
+    "board": "ataccama",
+    "discovered": true
+  },
+  {
+    "id": "lever-cogentanalytics",
+    "name": "Cogentanalytics",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/cogentanalytics",
+    "ats": "lever",
+    "board": "cogentanalytics",
     "discovered": true
   }
 ]
