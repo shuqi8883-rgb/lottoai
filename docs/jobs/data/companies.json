@@ -14013,16 +14013,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-coreoftheheart",
-    "name": "Coreoftheheart",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/coreoftheheart",
-    "ats": "ashby",
-    "board": "coreoftheheart",
-    "discovered": true
-  },
-  {
     "id": "ashby-coreplan",
     "name": "Coreplan",
     "category": "公开招聘企业",
@@ -26893,16 +26883,6 @@
     "discovered": true
   },
   {
-    "id": "lever-citcon",
-    "name": "Citcon",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/citcon",
-    "ats": "lever",
-    "board": "citcon",
-    "discovered": true
-  },
-  {
     "id": "lever-civitech",
     "name": "Civitech",
     "category": "公开招聘企业",
@@ -35363,16 +35343,6 @@
     "discovered": true
   },
   {
-    "id": "lever-brighte",
-    "name": "Brighte",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/brighte",
-    "ats": "lever",
-    "board": "brighte",
-    "discovered": true
-  },
-  {
     "id": "lever-buckmason",
     "name": "Buckmason",
     "category": "公开招聘企业",
@@ -41953,16 +41923,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-fundedclub",
-    "name": "Funded.club",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/fundedclub",
-    "ats": "greenhouse",
-    "board": "fundedclub",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-fuseglobalpartners",
     "name": "FuseGlobal",
     "category": "公开招聘企业",
@@ -46953,23 +46913,13 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
+    "id": "lever-acceldata",
+    "name": "Acceldata",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
+    "official": "https://jobs.lever.co/acceldata",
+    "ats": "lever",
+    "board": "acceldata",
     "discovered": true
   }
 ]
