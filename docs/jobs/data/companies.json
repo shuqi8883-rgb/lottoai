@@ -36583,16 +36583,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-superdial",
-    "name": "Superdial",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/superdial",
-    "ats": "ashby",
-    "board": "superdial",
-    "discovered": true
-  },
-  {
     "id": "lever-businesswire",
     "name": "Businesswire",
     "category": "公开招聘企业",
@@ -40370,16 +40360,6 @@
     "official": "https://boards.greenhouse.io/aiedu",
     "ats": "greenhouse",
     "board": "aiedu",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-akayshaenergy",
-    "name": "Akaysha Energy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/akayshaenergy",
-    "ats": "greenhouse",
-    "board": "akayshaenergy",
     "discovered": true
   },
   {
@@ -47050,26 +47030,6 @@
     "official": "https://jobs.lever.co/verse",
     "ats": "lever",
     "board": "verse",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
     "discovered": true
   }
 ]
