@@ -25163,16 +25163,6 @@
     "discovered": true
   },
   {
-    "id": "lever-airalo",
-    "name": "Airalo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/airalo",
-    "ats": "lever",
-    "board": "airalo",
-    "discovered": true
-  },
-  {
     "id": "lever-airship",
     "name": "Airship",
     "category": "公开招聘企业",
@@ -28640,16 +28630,6 @@
     "official": "https://jobs.lever.co/hexa",
     "ats": "lever",
     "board": "hexa",
-    "discovered": true
-  },
-  {
-    "id": "lever-heyjane",
-    "name": "Heyjane",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/heyjane",
-    "ats": "lever",
-    "board": "heyjane",
     "discovered": true
   },
   {
@@ -43123,16 +43103,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-surepay",
-    "name": "SurePay",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/surepay",
-    "ats": "greenhouse",
-    "board": "surepay",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-survata",
     "name": "Upwave",
     "category": "公开招聘企业",
@@ -46710,6 +46680,46 @@
     "official": "https://jobs.lever.co/zimperium",
     "ats": "lever",
     "board": "zimperium",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "ashby-lio",
+    "name": "Lio",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/lio",
+    "ats": "ashby",
+    "board": "lio",
+    "discovered": true
+  },
+  {
+    "id": "lever-animocabrands",
+    "name": "Animocabrands",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/animocabrands",
+    "ats": "lever",
+    "board": "animocabrands",
     "discovered": true
   }
 ]
