@@ -1473,26 +1473,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-alma",
-    "name": "Alma",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/alma",
-    "ats": "greenhouse",
-    "board": "alma",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-alma31",
-    "name": "Alma",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/alma31",
-    "ats": "greenhouse",
-    "board": "alma31",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-alohacollection",
     "name": "ALOHA Collection Inc.",
     "category": "公开招聘企业",
@@ -14163,16 +14143,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-cursor",
-    "name": "Cursor",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/cursor",
-    "ats": "ashby",
-    "board": "cursor",
-    "discovered": true
-  },
-  {
     "id": "ashby-cybcube",
     "name": "Cybcube",
     "category": "公开招聘企业",
@@ -22773,16 +22743,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-stradahq",
-    "name": "Stradahq",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/stradahq",
-    "ats": "ashby",
-    "board": "stradahq",
-    "discovered": true
-  },
-  {
     "id": "ashby-strala-ai",
     "name": "Strala Ai",
     "category": "公开招聘企业",
@@ -24893,16 +24853,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-zed",
-    "name": "Zed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/zed",
-    "ats": "ashby",
-    "board": "zed",
-    "discovered": true
-  },
-  {
     "id": "ashby-zeely",
     "name": "Zeely",
     "category": "公开招聘企业",
@@ -25500,16 +25450,6 @@
     "official": "https://jobs.lever.co/anglehealth",
     "ats": "lever",
     "board": "anglehealth",
-    "discovered": true
-  },
-  {
-    "id": "lever-animocabrands",
-    "name": "Animocabrands",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/animocabrands",
-    "ats": "lever",
-    "board": "animocabrands",
     "discovered": true
   },
   {
@@ -27340,16 +27280,6 @@
     "official": "https://jobs.lever.co/delfidiagnostics",
     "ats": "lever",
     "board": "delfidiagnostics",
-    "discovered": true
-  },
-  {
-    "id": "lever-deputy",
-    "name": "Deputy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/deputy",
-    "ats": "lever",
-    "board": "deputy",
     "discovered": true
   },
   {
@@ -32773,16 +32703,6 @@
     "discovered": true
   },
   {
-    "id": "lever-veo",
-    "name": "Veo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/veo",
-    "ats": "lever",
-    "board": "veo",
-    "discovered": true
-  },
-  {
     "id": "lever-verifiable",
     "name": "Verifiable",
     "category": "公开招聘企业",
@@ -33090,16 +33010,6 @@
     "official": "https://jobs.lever.co/wintermute-trading",
     "ats": "lever",
     "board": "wintermute-trading",
-    "discovered": true
-  },
-  {
-    "id": "lever-wisdomtree-2",
-    "name": "Wisdomtree 2",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/wisdomtree-2",
-    "ats": "lever",
-    "board": "wisdomtree-2",
     "discovered": true
   },
   {
@@ -40193,26 +40103,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-delasport",
-    "name": "Delasport",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/delasport",
-    "ats": "greenhouse",
-    "board": "delasport",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-delasportbulgaria",
-    "name": "Delasport",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/delasportbulgaria",
-    "ats": "greenhouse",
-    "board": "delasportbulgaria",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-dental365",
     "name": "Dental365",
     "category": "公开招聘企业",
@@ -46593,16 +46483,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-osmo",
     "name": "Osmo",
     "category": "公开招聘企业",
@@ -46613,16 +46493,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "ashby-blockstream",
     "name": "Blockstream",
     "category": "公开招聘企业",
@@ -46630,16 +46500,6 @@
     "official": "https://jobs.ashbyhq.com/blockstream",
     "ats": "ashby",
     "board": "blockstream",
-    "discovered": true
-  },
-  {
-    "id": "ashby-ftmo",
-    "name": "Ftmo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/ftmo",
-    "ats": "ashby",
-    "board": "ftmo",
     "discovered": true
   },
   {
@@ -46710,6 +46570,146 @@
     "official": "https://jobs.lever.co/moego",
     "ats": "lever",
     "board": "moego",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blumira",
+    "name": "Blumira",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blumira",
+    "ats": "greenhouse",
+    "board": "blumira",
+    "discovered": true
+  },
+  {
+    "id": "ashby-fleetworks",
+    "name": "Fleetworks",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/fleetworks",
+    "ats": "ashby",
+    "board": "fleetworks",
+    "discovered": true
+  },
+  {
+    "id": "ashby-gimlet",
+    "name": "Gimlet",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/gimlet",
+    "ats": "ashby",
+    "board": "gimlet",
+    "discovered": true
+  },
+  {
+    "id": "ashby-lumana",
+    "name": "Lumana",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/lumana",
+    "ats": "ashby",
+    "board": "lumana",
+    "discovered": true
+  },
+  {
+    "id": "ashby-odysseyml",
+    "name": "Odysseyml",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/odysseyml",
+    "ats": "ashby",
+    "board": "odysseyml",
+    "discovered": true
+  },
+  {
+    "id": "ashby-realfast",
+    "name": "Realfast",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/realfast",
+    "ats": "ashby",
+    "board": "realfast",
+    "discovered": true
+  },
+  {
+    "id": "lever-5amventures",
+    "name": "5Amventures",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/5amventures",
+    "ats": "lever",
+    "board": "5amventures",
+    "discovered": true
+  },
+  {
+    "id": "lever-infinit",
+    "name": "Infinit",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/infinit",
+    "ats": "lever",
+    "board": "infinit",
+    "discovered": true
+  },
+  {
+    "id": "lever-propelsoftware",
+    "name": "Propelsoftware",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/propelsoftware",
+    "ats": "lever",
+    "board": "propelsoftware",
+    "discovered": true
+  },
+  {
+    "id": "lever-protolabs",
+    "name": "Protolabs",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/protolabs",
+    "ats": "lever",
+    "board": "protolabs",
+    "discovered": true
+  },
+  {
+    "id": "lever-rocketship",
+    "name": "Rocketship",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/rocketship",
+    "ats": "lever",
+    "board": "rocketship",
+    "discovered": true
+  },
+  {
+    "id": "lever-synergyecp",
+    "name": "Synergyecp",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/synergyecp",
+    "ats": "lever",
+    "board": "synergyecp",
+    "discovered": true
+  },
+  {
+    "id": "lever-waterworks",
+    "name": "Waterworks",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/waterworks",
+    "ats": "lever",
+    "board": "waterworks",
+    "discovered": true
+  },
+  {
+    "id": "lever-zimperium",
+    "name": "Zimperium",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/zimperium",
+    "ats": "lever",
+    "board": "zimperium",
     "discovered": true
   }
 ]
