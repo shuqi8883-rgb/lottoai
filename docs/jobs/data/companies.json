@@ -21213,16 +21213,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-rootglobal",
-    "name": "Rootglobal",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/rootglobal",
-    "ats": "ashby",
-    "board": "rootglobal",
-    "discovered": true
-  },
-  {
     "id": "ashby-rothys",
     "name": "Rothys",
     "category": "公开招聘企业",
@@ -33270,16 +33260,6 @@
     "official": "https://jobs.ashbyhq.com/coalesce",
     "ats": "ashby",
     "board": "coalesce",
-    "discovered": true
-  },
-  {
-    "id": "ashby-cobot",
-    "name": "Cobot",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/cobot",
-    "ats": "ashby",
-    "board": "cobot",
     "discovered": true
   },
   {
@@ -46990,6 +46970,96 @@
     "official": "https://jobs.lever.co/datalabusa",
     "ats": "lever",
     "board": "datalabusa",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-a24",
+    "name": "A24",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/a24",
+    "ats": "greenhouse",
+    "board": "a24",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blastpoint",
+    "name": "BlastPoint",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blastpoint",
+    "ats": "greenhouse",
+    "board": "blastpoint",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-brightnetwork",
+    "name": "Bright Network",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/brightnetwork",
+    "ats": "greenhouse",
+    "board": "brightnetwork",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-builtinintegrationsandbox",
+    "name": "BuiltIn Integration Sandbox",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/builtinintegrationsandbox",
+    "ats": "greenhouse",
+    "board": "builtinintegrationsandbox",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cabify",
+    "name": "Cabify",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cabify",
+    "ats": "greenhouse",
+    "board": "cabify",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careervillage",
+    "name": "CareerVillage.org",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careervillage",
+    "ats": "greenhouse",
+    "board": "careervillage",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-tsmg",
+    "name": "Tsmg",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/tsmg",
+    "ats": "lever",
+    "board": "tsmg",
     "discovered": true
   }
 ]
