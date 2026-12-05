@@ -9803,16 +9803,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-kobie",
-    "name": "Kobie",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/kobie",
-    "ats": "greenhouse",
-    "board": "kobie",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-koho",
     "name": "Koho",
     "category": "公开招聘企业",
@@ -15800,16 +15790,6 @@
     "official": "https://jobs.ashbyhq.com/govwell",
     "ats": "ashby",
     "board": "govwell",
-    "discovered": true
-  },
-  {
-    "id": "ashby-gradient",
-    "name": "Gradient",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/gradient",
-    "ats": "ashby",
-    "board": "gradient",
     "discovered": true
   },
   {
@@ -25203,16 +25183,6 @@
     "discovered": true
   },
   {
-    "id": "lever-arrivelogistics",
-    "name": "Arrivelogistics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/arrivelogistics",
-    "ats": "lever",
-    "board": "arrivelogistics",
-    "discovered": true
-  },
-  {
     "id": "lever-artera",
     "name": "Artera",
     "category": "公开招聘企业",
@@ -28713,16 +28683,6 @@
     "discovered": true
   },
   {
-    "id": "lever-kobie",
-    "name": "Kobie",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/kobie",
-    "ats": "lever",
-    "board": "kobie",
-    "discovered": true
-  },
-  {
     "id": "lever-kodex",
     "name": "Kodex",
     "category": "公开招聘企业",
@@ -30783,16 +30743,6 @@
     "discovered": true
   },
   {
-    "id": "lever-redhorsecorp",
-    "name": "Redhorsecorp",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/redhorsecorp",
-    "ats": "lever",
-    "board": "redhorsecorp",
-    "discovered": true
-  },
-  {
     "id": "lever-redoxengine",
     "name": "Redoxengine",
     "category": "公开招聘企业",
@@ -31460,16 +31410,6 @@
     "official": "https://jobs.lever.co/spinai",
     "ats": "lever",
     "board": "spinai",
-    "discovered": true
-  },
-  {
-    "id": "lever-spotify",
-    "name": "Spotify",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/spotify",
-    "ats": "lever",
-    "board": "spotify",
     "discovered": true
   },
   {
@@ -46863,16 +46803,6 @@
     "discovered": true
   },
   {
-    "id": "lever-tsmg",
-    "name": "Tsmg",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/tsmg",
-    "ats": "lever",
-    "board": "tsmg",
-    "discovered": true
-  },
-  {
     "id": "ashby-binalyze",
     "name": "Binalyze",
     "category": "公开招聘企业",
@@ -48733,13 +48663,13 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
+    "official": "https://boards.greenhouse.io/watershed",
     "ats": "greenhouse",
-    "board": "goody",
+    "board": "watershed",
     "discovered": true
   }
 ]
