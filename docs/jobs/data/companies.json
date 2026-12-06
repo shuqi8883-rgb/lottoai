@@ -27193,16 +27193,6 @@
     "discovered": true
   },
   {
-    "id": "lever-energyrecovery",
-    "name": "Energyrecovery",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/energyrecovery",
-    "ats": "lever",
-    "board": "energyrecovery",
-    "discovered": true
-  },
-  {
     "id": "lever-engine",
     "name": "Engine",
     "category": "公开招聘企业",
@@ -28370,16 +28360,6 @@
     "official": "https://jobs.lever.co/inflowfed",
     "ats": "lever",
     "board": "inflowfed",
-    "discovered": true
-  },
-  {
-    "id": "lever-infraservices",
-    "name": "Infraservices",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/infraservices",
-    "ats": "lever",
-    "board": "infraservices",
     "discovered": true
   },
   {
@@ -30153,16 +30133,6 @@
     "discovered": true
   },
   {
-    "id": "lever-paytmpayments",
-    "name": "Paytmpayments",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/paytmpayments",
-    "ats": "lever",
-    "board": "paytmpayments",
-    "discovered": true
-  },
-  {
     "id": "lever-peerspace",
     "name": "Peerspace",
     "category": "公开招聘企业",
@@ -31890,16 +31860,6 @@
     "official": "https://jobs.lever.co/triallibrary",
     "ats": "lever",
     "board": "triallibrary",
-    "discovered": true
-  },
-  {
-    "id": "lever-trility",
-    "name": "Trility",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/trility",
-    "ats": "lever",
-    "board": "trility",
     "discovered": true
   },
   {
@@ -46880,186 +46840,6 @@
     "official": "https://boards.greenhouse.io/seesaw",
     "ats": "greenhouse",
     "board": "seesaw",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-selectmanagementgroup",
-    "name": "Select Management Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/selectmanagementgroup",
-    "ats": "greenhouse",
-    "board": "selectmanagementgroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-selffinancial",
-    "name": "Self Financial",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/selffinancial",
-    "ats": "greenhouse",
-    "board": "selffinancial",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-selinicapital",
-    "name": "Selini Capital",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/selinicapital",
-    "ats": "greenhouse",
-    "board": "selinicapital",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-semafor",
-    "name": "Semafor",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/semafor",
-    "ats": "greenhouse",
-    "board": "semafor",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sendbird",
-    "name": "Sendbird",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sendbird",
-    "ats": "greenhouse",
-    "board": "sendbird",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-senecaholdingscorpinternship",
-    "name": "Seneca Holdings Native American Internship Program",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/senecaholdingscorpinternship",
-    "ats": "greenhouse",
-    "board": "senecaholdingscorpinternship",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-senseiag",
-    "name": "Sensei Ag",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/senseiag",
-    "ats": "greenhouse",
-    "board": "senseiag",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sensiblecare",
-    "name": "Sensible Care",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sensiblecare",
-    "ats": "greenhouse",
-    "board": "sensiblecare",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sentinellabs",
-    "name": "SentinelOne",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sentinellabs",
-    "ats": "greenhouse",
-    "board": "sentinellabs",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-seranking",
-    "name": "SE Ranking",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/seranking",
-    "ats": "greenhouse",
-    "board": "seranking",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sercante",
-    "name": "Sercante",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sercante",
-    "ats": "greenhouse",
-    "board": "sercante",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-serhant",
-    "name": "Serhant",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/serhant",
-    "ats": "greenhouse",
-    "board": "serhant",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sesai",
-    "name": "SES",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sesai",
-    "ats": "greenhouse",
-    "board": "sesai",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sesamm",
-    "name": "SESAMm",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sesamm",
-    "ats": "greenhouse",
-    "board": "sesamm",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sesolabor",
-    "name": "Seso Inc.,",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sesolabor",
-    "ats": "greenhouse",
-    "board": "sesolabor",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-setpoint",
-    "name": "Setpoint",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/setpoint",
-    "ats": "greenhouse",
-    "board": "setpoint",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-setsales",
-    "name": "SetSales",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/setsales",
-    "ats": "greenhouse",
-    "board": "setsales",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sevenroomsuk",
-    "name": "SevenRooms, a DoorDash company - United Kingdom",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sevenroomsuk",
-    "ats": "greenhouse",
-    "board": "sevenroomsuk",
     "discovered": true
   },
   {
