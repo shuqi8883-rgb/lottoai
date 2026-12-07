@@ -39333,16 +39333,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-falconx",
-    "name": "FalconX",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/falconx",
-    "ats": "greenhouse",
-    "board": "falconx",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-fambrands",
     "name": "FAM Brands",
     "category": "公开招聘企业",
@@ -46963,16 +46953,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-medispend",
     "name": "MediSpend",
     "category": "公开招聘企业",
@@ -49753,16 +49733,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "ashby-fulcrum",
     "name": "Fulcrum",
     "category": "公开招聘企业",
@@ -49830,6 +49800,46 @@
     "official": "https://jobs.lever.co/octane",
     "ats": "lever",
     "board": "octane",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-agibank",
+    "name": "Agibank",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/agibank",
+    "ats": "greenhouse",
+    "board": "agibank",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-asgjobs",
+    "name": "-ASG-",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/asgjobs",
+    "ats": "greenhouse",
+    "board": "asgjobs",
+    "discovered": true
+  },
+  {
+    "id": "lever-deputy",
+    "name": "Deputy",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/deputy",
+    "ats": "lever",
+    "board": "deputy",
+    "discovered": true
+  },
+  {
+    "id": "lever-kpmgnz",
+    "name": "Kpmgnz",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/kpmgnz",
+    "ats": "lever",
+    "board": "kpmgnz",
     "discovered": true
   }
 ]
