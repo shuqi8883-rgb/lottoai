@@ -1663,16 +1663,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-amaehealth",
-    "name": "Amae Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/amaehealth",
-    "ats": "greenhouse",
-    "board": "amaehealth",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-amarok",
     "name": "AMAROK",
     "category": "公开招聘企业",
@@ -5270,16 +5260,6 @@
     "official": "https://boards.greenhouse.io/catawiki",
     "ats": "greenhouse",
     "board": "catawiki",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-catchafire",
-    "name": "Catchafire",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/catchafire",
-    "ats": "greenhouse",
-    "board": "catchafire",
     "discovered": true
   },
   {
@@ -12023,16 +12003,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-axle-mobility",
-    "name": "Axle Mobility",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/axle-mobility",
-    "ats": "ashby",
-    "board": "axle-mobility",
-    "discovered": true
-  },
-  {
     "id": "ashby-backmarket",
     "name": "Backmarket",
     "category": "公开招聘企业",
@@ -12850,16 +12820,6 @@
     "official": "https://jobs.ashbyhq.com/cas",
     "ats": "ashby",
     "board": "cas",
-    "discovered": true
-  },
-  {
-    "id": "ashby-catchafire",
-    "name": "Catchafire",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/catchafire",
-    "ats": "ashby",
-    "board": "catchafire",
     "discovered": true
   },
   {
@@ -16040,16 +16000,6 @@
     "official": "https://jobs.ashbyhq.com/healthleap",
     "ats": "ashby",
     "board": "healthleap",
-    "discovered": true
-  },
-  {
-    "id": "ashby-healthmatch",
-    "name": "Healthmatch",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/healthmatch",
-    "ats": "ashby",
-    "board": "healthmatch",
     "discovered": true
   },
   {
@@ -24083,16 +24033,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-withdaydream",
-    "name": "Withdaydream",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/withdaydream",
-    "ats": "ashby",
-    "board": "withdaydream",
-    "discovered": true
-  },
-  {
     "id": "ashby-withpulley",
     "name": "Withpulley",
     "category": "公开招聘企业",
@@ -24520,16 +24460,6 @@
     "official": "https://jobs.lever.co/actian",
     "ats": "lever",
     "board": "actian",
-    "discovered": true
-  },
-  {
-    "id": "lever-actionlife",
-    "name": "Actionlife",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/actionlife",
-    "ats": "lever",
-    "board": "actionlife",
     "discovered": true
   },
   {
@@ -33063,16 +32993,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-hockeystack",
-    "name": "Hockeystack",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/hockeystack",
-    "ats": "ashby",
-    "board": "hockeystack",
-    "discovered": true
-  },
-  {
     "id": "ashby-hudu",
     "name": "Hudu",
     "category": "公开招聘企业",
@@ -33540,16 +33460,6 @@
     "official": "https://jobs.ashbyhq.com/rev",
     "ats": "ashby",
     "board": "rev",
-    "discovered": true
-  },
-  {
-    "id": "ashby-revv-hq",
-    "name": "Revv Hq",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/revv-hq",
-    "ats": "ashby",
-    "board": "revv-hq",
     "discovered": true
   },
   {
@@ -34153,16 +34063,6 @@
     "discovered": true
   },
   {
-    "id": "lever-hightechhigh",
-    "name": "Hightechhigh",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/hightechhigh",
-    "ats": "lever",
-    "board": "hightechhigh",
-    "discovered": true
-  },
-  {
     "id": "lever-hint",
     "name": "Hint",
     "category": "公开招聘企业",
@@ -34570,16 +34470,6 @@
     "official": "https://jobs.lever.co/vesync",
     "ats": "lever",
     "board": "vesync",
-    "discovered": true
-  },
-  {
-    "id": "lever-vida",
-    "name": "Vida",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/vida",
-    "ats": "lever",
-    "board": "vida",
     "discovered": true
   },
   {
@@ -46343,16 +46233,6 @@
     "discovered": true
   },
   {
-    "id": "lever-spotify",
-    "name": "Spotify",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/spotify",
-    "ats": "lever",
-    "board": "spotify",
-    "discovered": true
-  },
-  {
     "id": "lever-tsmg",
     "name": "Tsmg",
     "category": "公开招聘企业",
@@ -46813,26 +46693,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "ashby-spekit",
     "name": "Spekit",
     "category": "公开招聘企业",
@@ -46890,6 +46750,86 @@
     "official": "https://jobs.lever.co/spekit",
     "ats": "lever",
     "board": "spekit",
+    "discovered": true
+  },
+  {
+    "id": "ashby-amca",
+    "name": "Amca",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/amca",
+    "ats": "ashby",
+    "board": "amca",
+    "discovered": true
+  },
+  {
+    "id": "ashby-base-power",
+    "name": "Base Power",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/base-power",
+    "ats": "ashby",
+    "board": "base-power",
+    "discovered": true
+  },
+  {
+    "id": "ashby-duet",
+    "name": "Duet",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/duet",
+    "ats": "ashby",
+    "board": "duet",
+    "discovered": true
+  },
+  {
+    "id": "ashby-workyard",
+    "name": "Workyard",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/workyard",
+    "ats": "ashby",
+    "board": "workyard",
+    "discovered": true
+  },
+  {
+    "id": "ashby-zania",
+    "name": "Zania",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/zania",
+    "ats": "ashby",
+    "board": "zania",
+    "discovered": true
+  },
+  {
+    "id": "lever-murgadoautomotive",
+    "name": "Murgadoautomotive",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/murgadoautomotive",
+    "ats": "lever",
+    "board": "murgadoautomotive",
+    "discovered": true
+  },
+  {
+    "id": "lever-propelsoftware",
+    "name": "Propelsoftware",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/propelsoftware",
+    "ats": "lever",
+    "board": "propelsoftware",
+    "discovered": true
+  },
+  {
+    "id": "lever-walkerconsultants",
+    "name": "Walkerconsultants",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/walkerconsultants",
+    "ats": "lever",
+    "board": "walkerconsultants",
     "discovered": true
   }
 ]
