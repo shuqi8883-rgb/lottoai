@@ -9093,16 +9093,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-eventsandinterns",
-    "name": "Events/University Recruiting",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/eventsandinterns",
-    "ats": "greenhouse",
-    "board": "eventsandinterns",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-ever",
     "name": "Ever",
     "category": "公开招聘企业",
@@ -12560,16 +12550,6 @@
     "official": "https://jobs.ashbyhq.com/cargado",
     "ats": "ashby",
     "board": "cargado",
-    "discovered": true
-  },
-  {
-    "id": "ashby-carnot-ai",
-    "name": "Carnot Ai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/carnot-ai",
-    "ats": "ashby",
-    "board": "carnot-ai",
     "discovered": true
   },
   {
@@ -31723,16 +31703,6 @@
     "discovered": true
   },
   {
-    "id": "lever-zushealth",
-    "name": "Zushealth",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/zushealth",
-    "ats": "lever",
-    "board": "zushealth",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-articulate",
     "name": "Articulate",
     "category": "公开招聘企业",
@@ -31920,16 +31890,6 @@
     "official": "https://jobs.ashbyhq.com/9-mothers",
     "ats": "ashby",
     "board": "9-mothers",
-    "discovered": true
-  },
-  {
-    "id": "ashby-algo1",
-    "name": "Algo1",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/algo1",
-    "ats": "ashby",
-    "board": "algo1",
     "discovered": true
   },
   {
@@ -34240,16 +34200,6 @@
     "official": "https://jobs.lever.co/mistplay",
     "ats": "lever",
     "board": "mistplay",
-    "discovered": true
-  },
-  {
-    "id": "lever-pathpoint",
-    "name": "Pathpoint",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/pathpoint",
-    "ats": "lever",
-    "board": "pathpoint",
     "discovered": true
   },
   {
@@ -39703,16 +39653,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-go1us",
-    "name": "Go1 United States",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/go1us",
-    "ats": "greenhouse",
-    "board": "go1us",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-go1vn",
     "name": "Go1 Vietnam",
     "category": "公开招聘企业",
@@ -40260,16 +40200,6 @@
     "official": "https://boards.greenhouse.io/sterlingtonpllc",
     "ats": "greenhouse",
     "board": "sterlingtonpllc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sti",
-    "name": "STI",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sti",
-    "ats": "greenhouse",
-    "board": "sti",
     "discovered": true
   },
   {
@@ -41943,16 +41873,6 @@
     "discovered": true
   },
   {
-    "id": "lever-acceldata",
-    "name": "Acceldata",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/acceldata",
-    "ats": "lever",
-    "board": "acceldata",
-    "discovered": true
-  },
-  {
     "id": "lever-airalo",
     "name": "Airalo",
     "category": "公开招聘企业",
@@ -43360,16 +43280,6 @@
     "official": "https://jobs.ashbyhq.com/jamssoftware",
     "ats": "ashby",
     "board": "jamssoftware",
-    "discovered": true
-  },
-  {
-    "id": "lever-cfsenergy",
-    "name": "Cfsenergy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/cfsenergy",
-    "ats": "lever",
-    "board": "cfsenergy",
     "discovered": true
   },
   {
@@ -46120,6 +46030,26 @@
     "official": "https://jobs.lever.co/shakepay",
     "ats": "lever",
     "board": "shakepay",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
     "discovered": true
   }
 ]
