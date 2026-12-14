@@ -4513,16 +4513,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-btig27",
-    "name": "BTIG",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/btig27",
-    "ats": "greenhouse",
-    "board": "btig27",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-bubble",
     "name": "Bubble",
     "category": "公开招聘企业",
@@ -21523,16 +21513,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-sona",
-    "name": "Sona",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/sona",
-    "ats": "ashby",
-    "board": "sona",
-    "discovered": true
-  },
-  {
     "id": "ashby-sonio",
     "name": "Sonio",
     "category": "公开招聘企业",
@@ -32873,16 +32853,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-rohlik",
-    "name": "Rohlik",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/rohlik",
-    "ats": "ashby",
-    "board": "rohlik",
-    "discovered": true
-  },
-  {
     "id": "ashby-salient",
     "name": "Salient",
     "category": "公开招聘企业",
@@ -36450,16 +36420,6 @@
     "official": "https://boards.greenhouse.io/pointdigitalfinance",
     "ats": "greenhouse",
     "board": "pointdigitalfinance",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-pointwild",
-    "name": "Point Wild",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/pointwild",
-    "ats": "greenhouse",
-    "board": "pointwild",
     "discovered": true
   },
   {
@@ -42853,16 +42813,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-openhomefoundation",
-    "name": "Openhomefoundation",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/openhomefoundation",
-    "ats": "ashby",
-    "board": "openhomefoundation",
-    "discovered": true
-  },
-  {
     "id": "ashby-superdial",
     "name": "Superdial",
     "category": "公开招聘企业",
@@ -46033,23 +45983,53 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
+    "id": "greenhouse-appviewx",
+    "name": "AppViewX",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
+    "official": "https://boards.greenhouse.io/appviewx",
     "ats": "greenhouse",
-    "board": "goody",
+    "board": "appviewx",
     "discovered": true
   },
   {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
+    "id": "greenhouse-aquia",
+    "name": "Aquia",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
+    "official": "https://boards.greenhouse.io/aquia",
     "ats": "greenhouse",
-    "board": "watershed",
+    "board": "aquia",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-arizonaliverhealth",
+    "name": "Arizona Liver Health",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/arizonaliverhealth",
+    "ats": "greenhouse",
+    "board": "arizonaliverhealth",
+    "discovered": true
+  },
+  {
+    "id": "lever-cfsenergy",
+    "name": "Cfsenergy",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/cfsenergy",
+    "ats": "lever",
+    "board": "cfsenergy",
+    "discovered": true
+  },
+  {
+    "id": "lever-pathpoint",
+    "name": "Pathpoint",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/pathpoint",
+    "ats": "lever",
+    "board": "pathpoint",
     "discovered": true
   }
 ]
