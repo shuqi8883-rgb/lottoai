@@ -36263,16 +36263,6 @@
     "discovered": true
   },
   {
-    "id": "lever-vidsy",
-    "name": "Vidsy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/vidsy",
-    "ats": "lever",
-    "board": "vidsy",
-    "discovered": true
-  },
-  {
     "id": "lever-visotrust",
     "name": "Visotrust",
     "category": "公开招聘企业",
@@ -36950,6 +36940,16 @@
     "official": "https://jobs.lever.co/agtonomy",
     "ats": "lever",
     "board": "agtonomy",
+    "discovered": true
+  },
+  {
+    "id": "ashby-hcompany",
+    "name": "Hcompany",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/hcompany",
+    "ats": "ashby",
+    "board": "hcompany",
     "discovered": true
   }
 ]
