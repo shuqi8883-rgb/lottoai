@@ -13733,16 +13733,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-nabucasa",
-    "name": "Nabucasa",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/nabucasa",
-    "ats": "ashby",
-    "board": "nabucasa",
-    "discovered": true
-  },
-  {
     "id": "ashby-nano-qt",
     "name": "Nano Qt",
     "category": "公开招聘企业",
@@ -23920,16 +23910,6 @@
     "official": "https://jobs.lever.co/miteksystems-2",
     "ats": "lever",
     "board": "miteksystems-2",
-    "discovered": true
-  },
-  {
-    "id": "lever-mobile-action",
-    "name": "Mobile Action",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/mobile-action",
-    "ats": "lever",
-    "board": "mobile-action",
     "discovered": true
   },
   {
@@ -36643,56 +36623,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-vipvermontinformationprocessing2",
-    "name": "Vermont Information Processing",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/vipvermontinformationprocessing2",
-    "ats": "greenhouse",
-    "board": "vipvermontinformationprocessing2",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-viralnation",
-    "name": "Viral Nation Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/viralnation",
-    "ats": "greenhouse",
-    "board": "viralnation",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-virbiotechnologyinc",
-    "name": "Vir Biotechnology",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/virbiotechnologyinc",
-    "ats": "greenhouse",
-    "board": "virbiotechnologyinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-virtru",
-    "name": "Virtru",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/virtru",
-    "ats": "greenhouse",
-    "board": "virtru",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-virtu",
-    "name": "Virtu Financial",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/virtu",
-    "ats": "greenhouse",
-    "board": "virtu",
-    "discovered": true
-  },
-  {
     "id": "ashby-avid4",
     "name": "Avid4",
     "category": "公开招聘企业",
@@ -36980,6 +36910,46 @@
     "official": "https://jobs.lever.co/weekdayworks",
     "ats": "lever",
     "board": "weekdayworks",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "ashby-galvany",
+    "name": "Galvany",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/galvany",
+    "ats": "ashby",
+    "board": "galvany",
+    "discovered": true
+  },
+  {
+    "id": "lever-agtonomy",
+    "name": "Agtonomy",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/agtonomy",
+    "ats": "lever",
+    "board": "agtonomy",
     "discovered": true
   }
 ]
