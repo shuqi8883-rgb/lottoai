@@ -28793,16 +28793,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-ntegrity",
-    "name": "Ntegrity",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/ntegrity",
-    "ats": "ashby",
-    "board": "ntegrity",
-    "discovered": true
-  },
-  {
     "id": "lever-businesswire",
     "name": "Businesswire",
     "category": "公开招聘企业",
@@ -30120,16 +30110,6 @@
     "official": "https://jobs.ashbyhq.com/zello",
     "ats": "ashby",
     "board": "zello",
-    "discovered": true
-  },
-  {
-    "id": "lever-waremalcomb",
-    "name": "Waremalcomb",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/waremalcomb",
-    "ats": "lever",
-    "board": "waremalcomb",
     "discovered": true
   },
   {
@@ -33713,16 +33693,6 @@
     "discovered": true
   },
   {
-    "id": "lever-jobgether",
-    "name": "Jobgether",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/jobgether",
-    "ats": "lever",
-    "board": "jobgether",
-    "discovered": true
-  },
-  {
     "id": "lever-objective",
     "name": "Objective",
     "category": "公开招聘企业",
@@ -34710,16 +34680,6 @@
     "official": "https://boards.greenhouse.io/go1eu",
     "ats": "greenhouse",
     "board": "go1eu",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-go1vn",
-    "name": "Go1 Vietnam",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/go1vn",
-    "ats": "greenhouse",
-    "board": "go1vn",
     "discovered": true
   },
   {
@@ -35983,16 +35943,6 @@
     "discovered": true
   },
   {
-    "id": "lever-xsolla",
-    "name": "Xsolla",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/xsolla",
-    "ats": "lever",
-    "board": "xsolla",
-    "discovered": true
-  },
-  {
     "id": "lever-zoyi",
     "name": "Zoyi",
     "category": "公开招聘企业",
@@ -36890,6 +36840,16 @@
     "official": "https://jobs.lever.co/blueland",
     "ats": "lever",
     "board": "blueland",
+    "discovered": true
+  },
+  {
+    "id": "lever-lalamove",
+    "name": "Lalamove",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/lalamove",
+    "ats": "lever",
+    "board": "lalamove",
     "discovered": true
   }
 ]
