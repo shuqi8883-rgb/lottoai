@@ -13273,16 +13273,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-montu-uk",
-    "name": "Montu Uk",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/montu-uk",
-    "ats": "ashby",
-    "board": "montu-uk",
-    "discovered": true
-  },
-  {
     "id": "ashby-monumental",
     "name": "Monumental",
     "category": "公开招聘企业",
@@ -24573,16 +24563,6 @@
     "discovered": true
   },
   {
-    "id": "lever-reviverx",
-    "name": "Reviverx",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/reviverx",
-    "ats": "lever",
-    "board": "reviverx",
-    "discovered": true
-  },
-  {
     "id": "lever-rezolutebio",
     "name": "Rezolutebio",
     "category": "公开招聘企业",
@@ -24880,16 +24860,6 @@
     "official": "https://jobs.lever.co/simulmedia",
     "ats": "lever",
     "board": "simulmedia",
-    "discovered": true
-  },
-  {
-    "id": "lever-singerlewak",
-    "name": "Singerlewak",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/singerlewak",
-    "ats": "lever",
-    "board": "singerlewak",
     "discovered": true
   },
   {
@@ -36570,6 +36540,36 @@
     "official": "https://jobs.lever.co/actionlife",
     "ats": "lever",
     "board": "actionlife",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-agoda",
+    "name": "Agoda",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/agoda",
+    "ats": "greenhouse",
+    "board": "agoda",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-axontalentcommunity",
+    "name": "Join Our Talent Community",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/axontalentcommunity",
+    "ats": "greenhouse",
+    "board": "axontalentcommunity",
+    "discovered": true
+  },
+  {
+    "id": "lever-skillerszone",
+    "name": "Skillerszone",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/skillerszone",
+    "ats": "lever",
+    "board": "skillerszone",
     "discovered": true
   }
 ]
