@@ -1973,16 +1973,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-applytoaktos",
-    "name": "Aktos",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/applytoaktos",
-    "ats": "greenhouse",
-    "board": "applytoaktos",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-applytocuebox",
     "name": "CueBox",
     "category": "公开招聘企业",
@@ -16863,16 +16853,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-space44",
-    "name": "Space44",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/space44",
-    "ats": "ashby",
-    "board": "space44",
-    "discovered": true
-  },
-  {
     "id": "ashby-span",
     "name": "Span",
     "category": "公开招聘企业",
@@ -31113,16 +31093,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-playpowerlabs",
-    "name": "Playpowerlabs",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/playpowerlabs",
-    "ats": "ashby",
-    "board": "playpowerlabs",
-    "discovered": true
-  },
-  {
     "id": "lever-anavationllc",
     "name": "Anavationllc",
     "category": "公开招聘企业",
@@ -33723,16 +33693,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-lantern",
     "name": "Lantern",
     "category": "公开招聘企业",
@@ -33740,16 +33700,6 @@
     "official": "https://boards.greenhouse.io/lantern",
     "ats": "greenhouse",
     "board": "lantern",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
     "discovered": true
   },
   {
@@ -33880,6 +33830,246 @@
     "official": "https://jobs.lever.co/federato",
     "ats": "lever",
     "board": "federato",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-103644278",
+    "name": "Lume Deodorant",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/103644278",
+    "ats": "greenhouse",
+    "board": "103644278",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-240tutoringinc",
+    "name": "240 Tutoring, Inc",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/240tutoringinc",
+    "ats": "greenhouse",
+    "board": "240tutoringinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-3dayblindscorporate",
+    "name": "3 Day Blinds (Corporate)",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/3dayblindscorporate",
+    "ats": "greenhouse",
+    "board": "3dayblindscorporate",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-3dayblindssales",
+    "name": "3 Day Blinds (Sales)",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/3dayblindssales",
+    "ats": "greenhouse",
+    "board": "3dayblindssales",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-a24",
+    "name": "A24",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/a24",
+    "ats": "greenhouse",
+    "board": "a24",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-abcellera",
+    "name": "AbCellera",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/abcellera",
+    "ats": "greenhouse",
+    "board": "abcellera",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-accesso",
+    "name": "accesso",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/accesso",
+    "ats": "greenhouse",
+    "board": "accesso",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-aceable",
+    "name": "Aceable",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/aceable",
+    "ats": "greenhouse",
+    "board": "aceable",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-achievementfirstnetworksupportcareers",
+    "name": "Achievement First Network Support",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/achievementfirstnetworksupportcareers",
+    "ats": "greenhouse",
+    "board": "achievementfirstnetworksupportcareers",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-agibank",
+    "name": "Agibank",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/agibank",
+    "ats": "greenhouse",
+    "board": "agibank",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-agoda",
+    "name": "Agoda",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/agoda",
+    "ats": "greenhouse",
+    "board": "agoda",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-aiedu",
+    "name": "The AI Education Project",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/aiedu",
+    "ats": "greenhouse",
+    "board": "aiedu",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-aippublishing",
+    "name": "AIP Publishing",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/aippublishing",
+    "ats": "greenhouse",
+    "board": "aippublishing",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-airup",
+    "name": "air up",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/airup",
+    "ats": "greenhouse",
+    "board": "airup",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-allianceus",
+    "name": "Alliance US",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/allianceus",
+    "ats": "greenhouse",
+    "board": "allianceus",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-allworthfinancial",
+    "name": "Allworth Financial",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/allworthfinancial",
+    "ats": "greenhouse",
+    "board": "allworthfinancial",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-alphataraxia",
+    "name": "Alphataraxia",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/alphataraxia",
+    "ats": "greenhouse",
+    "board": "alphataraxia",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-aluinternalopenings",
+    "name": "Internal ALU",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/aluinternalopenings",
+    "ats": "greenhouse",
+    "board": "aluinternalopenings",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-amaehealth",
+    "name": "Amae Health",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/amaehealth",
+    "ats": "greenhouse",
+    "board": "amaehealth",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-amyrisinc",
+    "name": "Amyris, Inc.",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/amyrisinc",
+    "ats": "greenhouse",
+    "board": "amyrisinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-andgosystems",
+    "name": "Andgo Systems",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/andgosystems",
+    "ats": "greenhouse",
+    "board": "andgosystems",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-method",
+    "name": "Method",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/method",
+    "ats": "greenhouse",
+    "board": "method",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-radar",
+    "name": "Radar",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/radar",
+    "ats": "greenhouse",
+    "board": "radar",
+    "discovered": true
+  },
+  {
+    "id": "ashby-lottie",
+    "name": "Lottie",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/lottie",
+    "ats": "ashby",
+    "board": "lottie",
     "discovered": true
   }
 ]
