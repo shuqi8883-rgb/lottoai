@@ -3803,16 +3803,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-bluebirdkidshealth",
-    "name": "Bluebird Kids Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/bluebirdkidshealth",
-    "ats": "greenhouse",
-    "board": "bluebirdkidshealth",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-bluecherry",
     "name": "BlueCherry",
     "category": "公开招聘企业",
@@ -6493,16 +6483,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-aescape",
-    "name": "Aescape",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/aescape",
-    "ats": "ashby",
-    "board": "aescape",
-    "discovered": true
-  },
-  {
     "id": "ashby-agent",
     "name": "Agent",
     "category": "公开招聘企业",
@@ -8833,16 +8813,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-contentoo",
-    "name": "Contentoo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/contentoo",
-    "ats": "ashby",
-    "board": "contentoo",
-    "discovered": true
-  },
-  {
     "id": "ashby-contoro",
     "name": "Contoro",
     "category": "公开招聘企业",
@@ -10533,16 +10503,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-futurefitai",
-    "name": "Futurefitai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/futurefitai",
-    "ats": "ashby",
-    "board": "futurefitai",
-    "discovered": true
-  },
-  {
     "id": "ashby-fwd-people",
     "name": "Fwd People",
     "category": "公开招聘企业",
@@ -11120,16 +11080,6 @@
     "official": "https://jobs.ashbyhq.com/hauler-hero",
     "ats": "ashby",
     "board": "hauler-hero",
-    "discovered": true
-  },
-  {
-    "id": "ashby-haus",
-    "name": "Haus",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/haus",
-    "ats": "ashby",
-    "board": "haus",
     "discovered": true
   },
   {
@@ -17893,16 +17843,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-tonicai",
-    "name": "Tonicai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/tonicai",
-    "ats": "ashby",
-    "board": "tonicai",
-    "discovered": true
-  },
-  {
     "id": "ashby-toogeza",
     "name": "Toogeza",
     "category": "公开招聘企业",
@@ -17960,16 +17900,6 @@
     "official": "https://jobs.ashbyhq.com/tremendous",
     "ats": "ashby",
     "board": "tremendous",
-    "discovered": true
-  },
-  {
-    "id": "ashby-tribe-ai",
-    "name": "Tribe Ai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/tribe-ai",
-    "ats": "ashby",
-    "board": "tribe-ai",
     "discovered": true
   },
   {
@@ -20053,16 +19983,6 @@
     "discovered": true
   },
   {
-    "id": "lever-bloom",
-    "name": "Bloom",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/bloom",
-    "ats": "lever",
-    "board": "bloom",
-    "discovered": true
-  },
-  {
     "id": "lever-bluebottlecoffee",
     "name": "Bluebottlecoffee",
     "category": "公开招聘企业",
@@ -22010,16 +21930,6 @@
     "official": "https://jobs.lever.co/hashtagpaid",
     "ats": "lever",
     "board": "hashtagpaid",
-    "discovered": true
-  },
-  {
-    "id": "lever-haus",
-    "name": "Haus",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/haus",
-    "ats": "lever",
-    "board": "haus",
     "discovered": true
   },
   {
@@ -24030,16 +23940,6 @@
     "official": "https://jobs.lever.co/pmaconsultants",
     "ats": "lever",
     "board": "pmaconsultants",
-    "discovered": true
-  },
-  {
-    "id": "lever-pointclickcare",
-    "name": "Pointclickcare",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/pointclickcare",
-    "ats": "lever",
-    "board": "pointclickcare",
     "discovered": true
   },
   {
@@ -29413,16 +29313,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-tillo",
-    "name": "Tillo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/tillo",
-    "ats": "ashby",
-    "board": "tillo",
-    "discovered": true
-  },
-  {
     "id": "ashby-twin-so",
     "name": "Twin So",
     "category": "公开招聘企业",
@@ -29530,16 +29420,6 @@
     "official": "https://jobs.lever.co/bee-talents",
     "ats": "lever",
     "board": "bee-talents",
-    "discovered": true
-  },
-  {
-    "id": "lever-brevo",
-    "name": "Brevo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/brevo",
-    "ats": "lever",
-    "board": "brevo",
     "discovered": true
   },
   {
@@ -30413,16 +30293,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-january",
-    "name": "January",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/january",
-    "ats": "greenhouse",
-    "board": "january",
-    "discovered": true
-  },
-  {
     "id": "ashby-alchemy",
     "name": "Alchemy",
     "category": "公开招聘企业",
@@ -30450,16 +30320,6 @@
     "official": "https://jobs.ashbyhq.com/ftmo",
     "ats": "ashby",
     "board": "ftmo",
-    "discovered": true
-  },
-  {
-    "id": "ashby-january",
-    "name": "January",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/january",
-    "ats": "ashby",
-    "board": "january",
     "discovered": true
   },
   {
@@ -33873,16 +33733,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-a24",
-    "name": "A24",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/a24",
-    "ats": "greenhouse",
-    "board": "a24",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-abcellera",
     "name": "AbCellera",
     "category": "公开招聘企业",
@@ -34044,7 +33894,7 @@
   },
   {
     "id": "greenhouse-method",
-    "name": "Method",
+    "name": "Method, a GlobalLogic company",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/method",
@@ -34054,7 +33904,7 @@
   },
   {
     "id": "greenhouse-radar",
-    "name": "Radar",
+    "name": "RADAR",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/radar",
@@ -34070,6 +33920,76 @@
     "official": "https://jobs.ashbyhq.com/lottie",
     "ats": "ashby",
     "board": "lottie",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "ashby-glimp-se",
+    "name": "Glimp Se",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/glimp-se",
+    "ats": "ashby",
+    "board": "glimp-se",
+    "discovered": true
+  },
+  {
+    "id": "ashby-joor",
+    "name": "Joor",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/joor",
+    "ats": "ashby",
+    "board": "joor",
+    "discovered": true
+  },
+  {
+    "id": "ashby-mirage",
+    "name": "Mirage",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/mirage",
+    "ats": "ashby",
+    "board": "mirage",
+    "discovered": true
+  },
+  {
+    "id": "ashby-oakland-feather-river-camp",
+    "name": "Oakland Feather River Camp",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/oakland-feather-river-camp",
+    "ats": "ashby",
+    "board": "oakland-feather-river-camp",
+    "discovered": true
+  },
+  {
+    "id": "lever-ou-education-services",
+    "name": "Ou Education Services",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/ou-education-services",
+    "ats": "lever",
+    "board": "ou-education-services",
     "discovered": true
   }
 ]
