@@ -19533,16 +19533,6 @@
     "discovered": true
   },
   {
-    "id": "lever-amityfdn",
-    "name": "Amityfdn",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/amityfdn",
-    "ats": "lever",
-    "board": "amityfdn",
-    "discovered": true
-  },
-  {
     "id": "lever-ampd-energy",
     "name": "Ampd Energy",
     "category": "公开招聘企业",
@@ -36513,26 +36503,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "lever-actionlife",
     "name": "Actionlife",
     "category": "公开招聘企业",
@@ -36570,6 +36540,26 @@
     "official": "https://jobs.lever.co/skillerszone",
     "ats": "lever",
     "board": "skillerszone",
+    "discovered": true
+  },
+  {
+    "id": "lever-reviverx",
+    "name": "Reviverx",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/reviverx",
+    "ats": "lever",
+    "board": "reviverx",
+    "discovered": true
+  },
+  {
+    "id": "lever-singerlewak",
+    "name": "Singerlewak",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/singerlewak",
+    "ats": "lever",
+    "board": "singerlewak",
     "discovered": true
   }
 ]
