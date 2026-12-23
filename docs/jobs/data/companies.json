@@ -1483,16 +1483,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-altanaai",
-    "name": "Altana",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/altanaai",
-    "ats": "greenhouse",
-    "board": "altanaai",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-altentechnologyusa",
     "name": "ALTEN Technology USA",
     "category": "公开招聘企业",
@@ -20203,16 +20193,6 @@
     "discovered": true
   },
   {
-    "id": "lever-celaralabs",
-    "name": "Celaralabs",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/celaralabs",
-    "ats": "lever",
-    "board": "celaralabs",
-    "discovered": true
-  },
-  {
     "id": "lever-celerion",
     "name": "Celerion",
     "category": "公开招聘企业",
@@ -31113,16 +31093,6 @@
     "discovered": true
   },
   {
-    "id": "lever-reviverx",
-    "name": "Reviverx",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/reviverx",
-    "ats": "lever",
-    "board": "reviverx",
-    "discovered": true
-  },
-  {
     "id": "lever-singerlewak",
     "name": "Singerlewak",
     "category": "公开招聘企业",
@@ -35870,6 +35840,36 @@
     "official": "https://jobs.lever.co/wachter",
     "ats": "lever",
     "board": "wachter",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-woodardcurran",
+    "name": "Woodardcurran",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/woodardcurran",
+    "ats": "lever",
+    "board": "woodardcurran",
     "discovered": true
   }
 ]
