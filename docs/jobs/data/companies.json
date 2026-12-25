@@ -26673,16 +26673,6 @@
     "discovered": true
   },
   {
-    "id": "lever-15five",
-    "name": "15Five",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/15five",
-    "ats": "lever",
-    "board": "15five",
-    "discovered": true
-  },
-  {
     "id": "lever-42dot",
     "name": "42Dot",
     "category": "公开招聘企业",
@@ -27000,16 +26990,6 @@
     "official": "https://jobs.lever.co/pinkoi",
     "ats": "lever",
     "board": "pinkoi",
-    "discovered": true
-  },
-  {
-    "id": "lever-pioneer-services",
-    "name": "Pioneer Services",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/pioneer-services",
-    "ats": "lever",
-    "board": "pioneer-services",
     "discovered": true
   },
   {
@@ -27713,26 +27693,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-bettercloud",
-    "name": "Bettercloud",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/bettercloud",
-    "ats": "greenhouse",
-    "board": "bettercloud",
-    "discovered": true
-  },
-  {
-    "id": "ashby-bettercloud",
-    "name": "Bettercloud",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/bettercloud",
-    "ats": "ashby",
-    "board": "bettercloud",
-    "discovered": true
-  },
-  {
     "id": "ashby-eztexting",
     "name": "Eztexting",
     "category": "公开招聘企业",
@@ -28000,16 +27960,6 @@
     "official": "https://jobs.lever.co/vestiairecollective",
     "ats": "lever",
     "board": "vestiairecollective",
-    "discovered": true
-  },
-  {
-    "id": "lever-titanelectric-ga",
-    "name": "Titanelectric Ga",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/titanelectric-ga",
-    "ats": "lever",
-    "board": "titanelectric-ga",
     "discovered": true
   },
   {
@@ -28813,16 +28763,6 @@
     "discovered": true
   },
   {
-    "id": "lever-bluelightconsulting",
-    "name": "Bluelightconsulting",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/bluelightconsulting",
-    "ats": "lever",
-    "board": "bluelightconsulting",
-    "discovered": true
-  },
-  {
     "id": "lever-bpmcpa",
     "name": "Bpmcpa",
     "category": "公开招聘企业",
@@ -29513,16 +29453,6 @@
     "discovered": true
   },
   {
-    "id": "lever-hatchit",
-    "name": "Hatchit",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/hatchit",
-    "ats": "lever",
-    "board": "hatchit",
-    "discovered": true
-  },
-  {
     "id": "lever-idt",
     "name": "Idt",
     "category": "公开招聘企业",
@@ -29570,16 +29500,6 @@
     "official": "https://jobs.ashbyhq.com/transgrid-energy",
     "ats": "ashby",
     "board": "transgrid-energy",
-    "discovered": true
-  },
-  {
-    "id": "lever-cfsenergy",
-    "name": "Cfsenergy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/cfsenergy",
-    "ats": "lever",
-    "board": "cfsenergy",
     "discovered": true
   },
   {
@@ -30360,16 +30280,6 @@
     "official": "https://jobs.lever.co/ellevationeducation",
     "ats": "lever",
     "board": "ellevationeducation",
-    "discovered": true
-  },
-  {
-    "id": "lever-evidentid",
-    "name": "Evidentid",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/evidentid",
-    "ats": "lever",
-    "board": "evidentid",
     "discovered": true
   },
   {
@@ -36143,26 +36053,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "lever-belkins",
     "name": "Belkins",
     "category": "公开招聘企业",
@@ -37230,6 +37120,96 @@
     "official": "https://jobs.lever.co/xometry",
     "ats": "lever",
     "board": "xometry",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-540",
+    "name": "540",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/540",
+    "ats": "greenhouse",
+    "board": "540",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-ansabiotechnologies",
+    "name": "Ansa Biotechnologies",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/ansabiotechnologies",
+    "ats": "greenhouse",
+    "board": "ansabiotechnologies",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-antaresrx",
+    "name": "Antares Therapeutics",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/antaresrx",
+    "ats": "greenhouse",
+    "board": "antaresrx",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-aperiatechnologies",
+    "name": "Aperia Technologies, Inc",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/aperiatechnologies",
+    "ats": "greenhouse",
+    "board": "aperiatechnologies",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-apexcompaniescsw",
+    "name": "Apex Companies - CSW",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/apexcompaniescsw",
+    "ats": "greenhouse",
+    "board": "apexcompaniescsw",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-appliedengineering",
+    "name": "Applied Engineering",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/appliedengineering",
+    "ats": "greenhouse",
+    "board": "appliedengineering",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-appomni",
+    "name": "AppOmni",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/appomni",
+    "ats": "greenhouse",
+    "board": "appomni",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-appviewx",
+    "name": "AppViewX",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/appviewx",
+    "ats": "greenhouse",
+    "board": "appviewx",
+    "discovered": true
+  },
+  {
+    "id": "lever-newton",
+    "name": "Newton",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/newton",
+    "ats": "lever",
+    "board": "newton",
     "discovered": true
   }
 ]
