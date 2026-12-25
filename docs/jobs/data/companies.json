@@ -22803,16 +22803,6 @@
     "discovered": true
   },
   {
-    "id": "lever-ninjavan",
-    "name": "Ninjavan",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/ninjavan",
-    "ats": "lever",
-    "board": "ninjavan",
-    "discovered": true
-  },
-  {
     "id": "lever-nitra",
     "name": "Nitra",
     "category": "公开招聘企业",
@@ -29913,16 +29903,6 @@
     "discovered": true
   },
   {
-    "id": "lever-robust-ai",
-    "name": "Robust Ai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/robust-ai",
-    "ats": "lever",
-    "board": "robust-ai",
-    "discovered": true
-  },
-  {
     "id": "lever-uvcyber",
     "name": "Uvcyber",
     "category": "公开招聘企业",
@@ -34933,16 +34913,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-rollstack",
-    "name": "Rollstack",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/rollstack",
-    "ats": "greenhouse",
-    "board": "rollstack",
-    "discovered": true
-  },
-  {
     "id": "ashby-augmodo",
     "name": "Augmodo",
     "category": "公开招聘企业",
@@ -34960,16 +34930,6 @@
     "official": "https://jobs.ashbyhq.com/h2analytics",
     "ats": "ashby",
     "board": "h2analytics",
-    "discovered": true
-  },
-  {
-    "id": "ashby-rollstack",
-    "name": "Rollstack",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/rollstack",
-    "ats": "ashby",
-    "board": "rollstack",
     "discovered": true
   },
   {
@@ -37210,6 +37170,86 @@
     "official": "https://jobs.lever.co/newton",
     "ats": "lever",
     "board": "newton",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-15five",
+    "name": "15Five",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/15five",
+    "ats": "lever",
+    "board": "15five",
+    "discovered": true
+  },
+  {
+    "id": "lever-bluelightconsulting",
+    "name": "Bluelightconsulting",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/bluelightconsulting",
+    "ats": "lever",
+    "board": "bluelightconsulting",
+    "discovered": true
+  },
+  {
+    "id": "lever-cfsenergy",
+    "name": "Cfsenergy",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/cfsenergy",
+    "ats": "lever",
+    "board": "cfsenergy",
+    "discovered": true
+  },
+  {
+    "id": "lever-evidentid",
+    "name": "Evidentid",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/evidentid",
+    "ats": "lever",
+    "board": "evidentid",
+    "discovered": true
+  },
+  {
+    "id": "lever-hatchit",
+    "name": "Hatchit",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/hatchit",
+    "ats": "lever",
+    "board": "hatchit",
+    "discovered": true
+  },
+  {
+    "id": "lever-titanelectric-ga",
+    "name": "Titanelectric Ga",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/titanelectric-ga",
+    "ats": "lever",
+    "board": "titanelectric-ga",
     "discovered": true
   }
 ]
