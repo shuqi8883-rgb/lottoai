@@ -19243,16 +19243,6 @@
     "discovered": true
   },
   {
-    "id": "lever-apolloagriculture",
-    "name": "Apolloagriculture",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/apolloagriculture",
-    "ats": "lever",
-    "board": "apolloagriculture",
-    "discovered": true
-  },
-  {
     "id": "lever-applydigital",
     "name": "Applydigital",
     "category": "公开招聘企业",
@@ -21353,16 +21343,6 @@
     "discovered": true
   },
   {
-    "id": "lever-gorh",
-    "name": "Gorh",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/gorh",
-    "ats": "lever",
-    "board": "gorh",
-    "discovered": true
-  },
-  {
     "id": "lever-goswift",
     "name": "Goswift",
     "category": "公开招聘企业",
@@ -21430,16 +21410,6 @@
     "official": "https://jobs.lever.co/greenlight",
     "ats": "lever",
     "board": "greenlight",
-    "discovered": true
-  },
-  {
-    "id": "lever-gridware",
-    "name": "Gridware",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/gridware",
-    "ats": "lever",
-    "board": "gridware",
     "discovered": true
   },
   {
@@ -36180,6 +36150,66 @@
     "official": "https://jobs.lever.co/oowlish",
     "ats": "lever",
     "board": "oowlish",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-belkins",
+    "name": "Belkins",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/belkins",
+    "ats": "lever",
+    "board": "belkins",
+    "discovered": true
+  },
+  {
+    "id": "lever-rigetti",
+    "name": "Rigetti",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/rigetti",
+    "ats": "lever",
+    "board": "rigetti",
+    "discovered": true
+  },
+  {
+    "id": "lever-roadrunner-studios",
+    "name": "Roadrunner Studios",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/roadrunner-studios",
+    "ats": "lever",
+    "board": "roadrunner-studios",
+    "discovered": true
+  },
+  {
+    "id": "lever-sprymethods",
+    "name": "Sprymethods",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/sprymethods",
+    "ats": "lever",
+    "board": "sprymethods",
     "discovered": true
   }
 ]
