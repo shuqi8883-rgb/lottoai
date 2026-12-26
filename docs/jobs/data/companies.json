@@ -26813,16 +26813,6 @@
     "discovered": true
   },
   {
-    "id": "lever-cxtsoftware",
-    "name": "Cxtsoftware",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/cxtsoftware",
-    "ats": "lever",
-    "board": "cxtsoftware",
-    "discovered": true
-  },
-  {
     "id": "lever-fnatic",
     "name": "Fnatic",
     "category": "公开招聘企业",
@@ -35863,16 +35853,6 @@
     "discovered": true
   },
   {
-    "id": "lever-jobgether",
-    "name": "Jobgether",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/jobgether",
-    "ats": "lever",
-    "board": "jobgether",
-    "discovered": true
-  },
-  {
     "id": "lever-21hhs",
     "name": "21Hhs",
     "category": "公开招聘企业",
@@ -35900,16 +35880,6 @@
     "official": "https://jobs.lever.co/agile-defense",
     "ats": "lever",
     "board": "agile-defense",
-    "discovered": true
-  },
-  {
-    "id": "lever-amtengineering",
-    "name": "Amtengineering",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/amtengineering",
-    "ats": "lever",
-    "board": "amtengineering",
     "discovered": true
   },
   {
@@ -36160,6 +36130,26 @@
     "official": "https://jobs.lever.co/robust-ai",
     "ats": "lever",
     "board": "robust-ai",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
     "discovered": true
   }
 ]
