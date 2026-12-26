@@ -28753,16 +28753,6 @@
     "discovered": true
   },
   {
-    "id": "lever-kpmgnz",
-    "name": "Kpmgnz",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/kpmgnz",
-    "ats": "lever",
-    "board": "kpmgnz",
-    "discovered": true
-  },
-  {
     "id": "ashby-braiins",
     "name": "Braiins",
     "category": "公开招聘企业",
@@ -36133,23 +36123,13 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
+    "id": "lever-amtengineering",
+    "name": "Amtengineering",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
+    "official": "https://jobs.lever.co/amtengineering",
+    "ats": "lever",
+    "board": "amtengineering",
     "discovered": true
   }
 ]
