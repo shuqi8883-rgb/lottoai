@@ -36053,156 +36053,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-wildalaskancompany",
-    "name": "Wild Alaskan Company",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wildalaskancompany",
-    "ats": "greenhouse",
-    "board": "wildalaskancompany",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wilsonelser",
-    "name": "Wilson Elser - Business & Legal Professionals",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wilsonelser",
-    "ats": "greenhouse",
-    "board": "wilsonelser",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wilsonelserattorneys",
-    "name": "Wilson Elser - Attorneys",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wilsonelserattorneys",
-    "ats": "greenhouse",
-    "board": "wilsonelserattorneys",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wing",
-    "name": "Wing",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wing",
-    "ats": "greenhouse",
-    "board": "wing",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-winhomeinspection",
-    "name": "WIN Home Inspection",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/winhomeinspection",
-    "ats": "greenhouse",
-    "board": "winhomeinspection",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-winrock",
-    "name": "Winrock International",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/winrock",
-    "ats": "greenhouse",
-    "board": "winrock",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-winton",
-    "name": "Winton",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/winton",
-    "ats": "greenhouse",
-    "board": "winton",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-withcoverage",
-    "name": "WithCoverage",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/withcoverage",
-    "ats": "greenhouse",
-    "board": "withcoverage",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-withmeinc",
-    "name": "WithMe, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/withmeinc",
-    "ats": "greenhouse",
-    "board": "withmeinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wizeline",
-    "name": "WIZELINE",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wizeline",
-    "ats": "greenhouse",
-    "board": "wizeline",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wizinc",
-    "name": "Wiz, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wizinc",
-    "ats": "greenhouse",
-    "board": "wizinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wolt",
-    "name": "Wolt - English",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wolt",
-    "ats": "greenhouse",
-    "board": "wolt",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-wonderschool",
-    "name": "Wonderschool",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/wonderschool",
-    "ats": "greenhouse",
-    "board": "wonderschool",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-woo",
-    "name": "WOO X",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/woo",
-    "ats": "greenhouse",
-    "board": "woo",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-woolpert",
-    "name": "Woolpert",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/woolpert",
-    "ats": "greenhouse",
-    "board": "woolpert",
-    "discovered": true
-  },
-  {
     "id": "lever-gorh",
     "name": "Gorh",
     "category": "公开招聘企业",
@@ -36310,6 +36160,26 @@
     "official": "https://jobs.lever.co/robust-ai",
     "ats": "lever",
     "board": "robust-ai",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
     "discovered": true
   }
 ]
