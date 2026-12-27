@@ -26753,16 +26753,6 @@
     "discovered": true
   },
   {
-    "id": "lever-circadiahealth",
-    "name": "Circadiahealth",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/circadiahealth",
-    "ats": "lever",
-    "board": "circadiahealth",
-    "discovered": true
-  },
-  {
     "id": "lever-coingecko",
     "name": "Coingecko",
     "category": "公开招聘企业",
@@ -36130,6 +36120,46 @@
     "official": "https://jobs.lever.co/amtengineering",
     "ats": "lever",
     "board": "amtengineering",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-jobgether",
+    "name": "Jobgether",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/jobgether",
+    "ats": "lever",
+    "board": "jobgether",
+    "discovered": true
+  },
+  {
+    "id": "lever-kpmgnz",
+    "name": "Kpmgnz",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/kpmgnz",
+    "ats": "lever",
+    "board": "kpmgnz",
     "discovered": true
   }
 ]
