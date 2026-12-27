@@ -23643,16 +23643,6 @@
     "discovered": true
   },
   {
-    "id": "lever-radformation",
-    "name": "Radformation",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/radformation",
-    "ats": "lever",
-    "board": "radformation",
-    "discovered": true
-  },
-  {
     "id": "lever-raine",
     "name": "Raine",
     "category": "公开招聘企业",
@@ -34334,7 +34324,7 @@
   },
   {
     "id": "greenhouse-method",
-    "name": "Method",
+    "name": "Method, a GlobalLogic company",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/method",
@@ -34344,12 +34334,92 @@
   },
   {
     "id": "greenhouse-radar",
-    "name": "Radar",
+    "name": "RADAR",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/radar",
     "ats": "greenhouse",
     "board": "radar",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "ashby-kikoff",
+    "name": "Kikoff",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/kikoff",
+    "ats": "ashby",
+    "board": "kikoff",
+    "discovered": true
+  },
+  {
+    "id": "lever-andersencorp",
+    "name": "Andersencorp",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/andersencorp",
+    "ats": "lever",
+    "board": "andersencorp",
+    "discovered": true
+  },
+  {
+    "id": "lever-cagents",
+    "name": "Cagents",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/cagents",
+    "ats": "lever",
+    "board": "cagents",
+    "discovered": true
+  },
+  {
+    "id": "lever-juno",
+    "name": "Juno",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/juno",
+    "ats": "lever",
+    "board": "juno",
+    "discovered": true
+  },
+  {
+    "id": "lever-karat",
+    "name": "Karat",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/karat",
+    "ats": "lever",
+    "board": "karat",
+    "discovered": true
+  },
+  {
+    "id": "lever-titanelectric-ga",
+    "name": "Titanelectric Ga",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/titanelectric-ga",
+    "ats": "lever",
+    "board": "titanelectric-ga",
     "discovered": true
   }
 ]
