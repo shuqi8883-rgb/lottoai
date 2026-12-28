@@ -12773,16 +12773,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-mebe",
-    "name": "Mebe",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/mebe",
-    "ats": "ashby",
-    "board": "mebe",
-    "discovered": true
-  },
-  {
     "id": "ashby-medely",
     "name": "Medely",
     "category": "公开招聘企业",
@@ -22373,16 +22363,6 @@
     "discovered": true
   },
   {
-    "id": "lever-margo-group",
-    "name": "Margo Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/margo-group",
-    "ats": "lever",
-    "board": "margo-group",
-    "discovered": true
-  },
-  {
     "id": "lever-marigoldhealth",
     "name": "Marigoldhealth",
     "category": "公开招聘企业",
@@ -24213,16 +24193,6 @@
     "discovered": true
   },
   {
-    "id": "lever-sqaservices",
-    "name": "Sqaservices",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/sqaservices",
-    "ats": "lever",
-    "board": "sqaservices",
-    "discovered": true
-  },
-  {
     "id": "lever-stable",
     "name": "Stable",
     "category": "公开招聘企业",
@@ -24530,26 +24500,6 @@
     "official": "https://jobs.lever.co/thesalesfactory",
     "ats": "lever",
     "board": "thesalesfactory",
-    "discovered": true
-  },
-  {
-    "id": "lever-thinkahead",
-    "name": "Thinkahead",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/thinkahead",
-    "ats": "lever",
-    "board": "thinkahead",
-    "discovered": true
-  },
-  {
-    "id": "lever-tildei",
-    "name": "Tildei",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/tildei",
-    "ats": "lever",
-    "board": "tildei",
     "discovered": true
   },
   {
@@ -26380,16 +26330,6 @@
     "official": "https://jobs.ashbyhq.com/salient",
     "ats": "ashby",
     "board": "salient",
-    "discovered": true
-  },
-  {
-    "id": "ashby-salonkee",
-    "name": "Salonkee",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/salonkee",
-    "ats": "ashby",
-    "board": "salonkee",
     "discovered": true
   },
   {
@@ -29663,16 +29603,6 @@
     "discovered": true
   },
   {
-    "id": "lever-parnalllaw",
-    "name": "Parnalllaw",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/parnalllaw",
-    "ats": "lever",
-    "board": "parnalllaw",
-    "discovered": true
-  },
-  {
     "id": "lever-q-ctrl",
     "name": "Q Ctrl",
     "category": "公开招聘企业",
@@ -30673,16 +30603,6 @@
     "discovered": true
   },
   {
-    "id": "lever-ttecdigital",
-    "name": "Ttecdigital",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/ttecdigital",
-    "ats": "lever",
-    "board": "ttecdigital",
-    "discovered": true
-  },
-  {
     "id": "lever-wachter",
     "name": "Wachter",
     "category": "公开招聘企业",
@@ -30920,16 +30840,6 @@
     "official": "https://jobs.ashbyhq.com/arketa",
     "ats": "ashby",
     "board": "arketa",
-    "discovered": true
-  },
-  {
-    "id": "lever-21hhs",
-    "name": "21Hhs",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/21hhs",
-    "ats": "lever",
-    "board": "21hhs",
     "discovered": true
   },
   {
@@ -31390,16 +31300,6 @@
     "official": "https://boards.greenhouse.io/guild",
     "ats": "greenhouse",
     "board": "guild",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-guildgaragegroup",
-    "name": "Guild Garage Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/guildgaragegroup",
-    "ats": "greenhouse",
-    "board": "guildgaragegroup",
     "discovered": true
   },
   {
@@ -32750,16 +32650,6 @@
     "official": "https://boards.greenhouse.io/infinitumelectric",
     "ats": "greenhouse",
     "board": "infinitumelectric",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-inflect",
-    "name": "Inflect",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/inflect",
-    "ats": "greenhouse",
-    "board": "inflect",
     "discovered": true
   },
   {
@@ -36230,16 +36120,6 @@
     "official": "https://boards.greenhouse.io/oscar",
     "ats": "greenhouse",
     "board": "oscar",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-oshihealth",
-    "name": "Oshi Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/oshihealth",
-    "ats": "greenhouse",
-    "board": "oshihealth",
     "discovered": true
   },
   {
