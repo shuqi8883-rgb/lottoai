@@ -1063,16 +1063,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-airnorth",
-    "name": "Air North",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/airnorth",
-    "ats": "greenhouse",
-    "board": "airnorth",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-airship",
     "name": "Airship",
     "category": "公开招聘企业",
@@ -18383,16 +18373,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-whitecircle",
-    "name": "Whitecircle",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/whitecircle",
-    "ats": "ashby",
-    "board": "whitecircle",
-    "discovered": true
-  },
-  {
     "id": "ashby-widgetfactory",
     "name": "Widgetfactory",
     "category": "公开招聘企业",
@@ -18830,16 +18810,6 @@
     "official": "https://jobs.lever.co/accesssoftek",
     "ats": "lever",
     "board": "accesssoftek",
-    "discovered": true
-  },
-  {
-    "id": "lever-acds",
-    "name": "Acds",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/acds",
-    "ats": "lever",
-    "board": "acds",
     "discovered": true
   },
   {
@@ -20203,16 +20173,6 @@
     "discovered": true
   },
   {
-    "id": "lever-collabora",
-    "name": "Collabora",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/collabora",
-    "ats": "lever",
-    "board": "collabora",
-    "discovered": true
-  },
-  {
     "id": "lever-companial",
     "name": "Companial",
     "category": "公开招聘企业",
@@ -20230,16 +20190,6 @@
     "official": "https://jobs.lever.co/compassx",
     "ats": "lever",
     "board": "compassx",
-    "discovered": true
-  },
-  {
-    "id": "lever-computercare",
-    "name": "Computercare",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/computercare",
-    "ats": "lever",
-    "board": "computercare",
     "discovered": true
   },
   {
@@ -20360,16 +20310,6 @@
     "official": "https://jobs.lever.co/crosslaketech",
     "ats": "lever",
     "board": "crosslaketech",
-    "discovered": true
-  },
-  {
-    "id": "lever-crypto",
-    "name": "Crypto",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/crypto",
-    "ats": "lever",
-    "board": "crypto",
     "discovered": true
   },
   {
@@ -21083,16 +21023,6 @@
     "discovered": true
   },
   {
-    "id": "lever-fundrise",
-    "name": "Fundrise",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/fundrise",
-    "ats": "lever",
-    "board": "fundrise",
-    "discovered": true
-  },
-  {
     "id": "lever-fuse",
     "name": "Fuse",
     "category": "公开招聘企业",
@@ -21170,16 +21100,6 @@
     "official": "https://jobs.lever.co/gess",
     "ats": "lever",
     "board": "gess",
-    "discovered": true
-  },
-  {
-    "id": "lever-ghj",
-    "name": "Ghj",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/ghj",
-    "ats": "lever",
-    "board": "ghj",
     "discovered": true
   },
   {
@@ -21290,16 +21210,6 @@
     "official": "https://jobs.lever.co/gr0",
     "ats": "lever",
     "board": "gr0",
-    "discovered": true
-  },
-  {
-    "id": "lever-grailbio",
-    "name": "Grailbio",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/grailbio",
-    "ats": "lever",
-    "board": "grailbio",
     "discovered": true
   },
   {
@@ -21683,16 +21593,6 @@
     "discovered": true
   },
   {
-    "id": "lever-isee",
-    "name": "Isee",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/isee",
-    "ats": "lever",
-    "board": "isee",
-    "discovered": true
-  },
-  {
     "id": "lever-jane",
     "name": "Jane",
     "category": "公开招聘企业",
@@ -22013,16 +21913,6 @@
     "discovered": true
   },
   {
-    "id": "lever-lifestance",
-    "name": "Lifestance",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lifestance",
-    "ats": "lever",
-    "board": "lifestance",
-    "discovered": true
-  },
-  {
     "id": "lever-lindblad-expeditions",
     "name": "Lindblad Expeditions",
     "category": "公开招聘企业",
@@ -22110,16 +22000,6 @@
     "official": "https://jobs.lever.co/loopreturns",
     "ats": "lever",
     "board": "loopreturns",
-    "discovered": true
-  },
-  {
-    "id": "lever-lsaweb",
-    "name": "Lsaweb",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lsaweb",
-    "ats": "lever",
-    "board": "lsaweb",
     "discovered": true
   },
   {
@@ -24280,16 +24160,6 @@
     "official": "https://jobs.lever.co/teamsnap",
     "ats": "lever",
     "board": "teamsnap",
-    "discovered": true
-  },
-  {
-    "id": "lever-telesat",
-    "name": "Telesat",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/telesat",
-    "ats": "lever",
-    "board": "telesat",
     "discovered": true
   },
   {
@@ -27563,16 +27433,6 @@
     "discovered": true
   },
   {
-    "id": "lever-usasurveyjob",
-    "name": "Usasurveyjob",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/usasurveyjob",
-    "ats": "lever",
-    "board": "usasurveyjob",
-    "discovered": true
-  },
-  {
     "id": "lever-mainspringenergy",
     "name": "Mainspringenergy",
     "category": "公开招聘企业",
@@ -28543,16 +28403,6 @@
     "discovered": true
   },
   {
-    "id": "lever-carolinacenterforaba",
-    "name": "Carolinacenterforaba",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/carolinacenterforaba",
-    "ats": "lever",
-    "board": "carolinacenterforaba",
-    "discovered": true
-  },
-  {
     "id": "lever-quenchwater",
     "name": "Quenchwater",
     "category": "公开招聘企业",
@@ -28770,16 +28620,6 @@
     "official": "https://jobs.lever.co/lsa-hr",
     "ats": "lever",
     "board": "lsa-hr",
-    "discovered": true
-  },
-  {
-    "id": "lever-mantisinnovation",
-    "name": "Mantisinnovation",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/mantisinnovation",
-    "ats": "lever",
-    "board": "mantisinnovation",
     "discovered": true
   },
   {
@@ -29093,16 +28933,6 @@
     "discovered": true
   },
   {
-    "id": "lever-ispace-inc",
-    "name": "Ispace Inc",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/ispace-inc",
-    "ats": "lever",
-    "board": "ispace-inc",
-    "discovered": true
-  },
-  {
     "id": "lever-latitudeinc",
     "name": "Latitudeinc",
     "category": "公开招聘企业",
@@ -29250,16 +29080,6 @@
     "official": "https://jobs.lever.co/idmworks",
     "ats": "lever",
     "board": "idmworks",
-    "discovered": true
-  },
-  {
-    "id": "lever-intersect",
-    "name": "Intersect",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/intersect",
-    "ats": "lever",
-    "board": "intersect",
     "discovered": true
   },
   {
@@ -29573,16 +29393,6 @@
     "discovered": true
   },
   {
-    "id": "lever-destinationknot",
-    "name": "Destinationknot",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/destinationknot",
-    "ats": "lever",
-    "board": "destinationknot",
-    "discovered": true
-  },
-  {
     "id": "lever-objective",
     "name": "Objective",
     "category": "公开招聘企业",
@@ -29610,16 +29420,6 @@
     "official": "https://jobs.ashbyhq.com/rohlik",
     "ats": "ashby",
     "board": "rohlik",
-    "discovered": true
-  },
-  {
-    "id": "lever-bannerbank",
-    "name": "Bannerbank",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/bannerbank",
-    "ats": "lever",
-    "board": "bannerbank",
     "discovered": true
   },
   {
@@ -30223,16 +30023,6 @@
     "discovered": true
   },
   {
-    "id": "lever-gopuff",
-    "name": "Gopuff",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/gopuff",
-    "ats": "lever",
-    "board": "gopuff",
-    "discovered": true
-  },
-  {
     "id": "ashby-augmodo",
     "name": "Augmodo",
     "category": "公开招聘企业",
@@ -30373,16 +30163,6 @@
     "discovered": true
   },
   {
-    "id": "lever-straighterline",
-    "name": "Straighterline",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/straighterline",
-    "ats": "lever",
-    "board": "straighterline",
-    "discovered": true
-  },
-  {
     "id": "lever-surglogs",
     "name": "Surglogs",
     "category": "公开招聘企业",
@@ -30470,26 +30250,6 @@
     "official": "https://jobs.lever.co/h1",
     "ats": "lever",
     "board": "h1",
-    "discovered": true
-  },
-  {
-    "id": "lever-paytmpayments",
-    "name": "Paytmpayments",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/paytmpayments",
-    "ats": "lever",
-    "board": "paytmpayments",
-    "discovered": true
-  },
-  {
-    "id": "lever-walkerconsultants",
-    "name": "Walkerconsultants",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/walkerconsultants",
-    "ats": "lever",
-    "board": "walkerconsultants",
     "discovered": true
   },
   {
@@ -30770,16 +30530,6 @@
     "official": "https://jobs.lever.co/sprymethods",
     "ats": "lever",
     "board": "sprymethods",
-    "discovered": true
-  },
-  {
-    "id": "lever-gorh",
-    "name": "Gorh",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/gorh",
-    "ats": "lever",
-    "board": "gorh",
     "discovered": true
   },
   {
@@ -35813,26 +35563,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-kobie",
     "name": "Kobie",
     "category": "公开招聘企业",
@@ -36343,1716 +36073,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-lusternational",
-    "name": "Luster National",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lusternational",
-    "ats": "greenhouse",
-    "board": "lusternational",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lydech",
-    "name": "Lydech Thermal Acoustic Solutions (TAS)",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lydech",
-    "ats": "greenhouse",
-    "board": "lydech",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lyellimmunopharma",
-    "name": "Lyell Immunopharma",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lyellimmunopharma",
-    "ats": "greenhouse",
-    "board": "lyellimmunopharma",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lyft",
-    "name": "Lyft",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lyft",
-    "ats": "greenhouse",
-    "board": "lyft",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lynxanalytics",
-    "name": "Lynx Analytics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lynxanalytics",
-    "ats": "greenhouse",
-    "board": "lynxanalytics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lyratechgroup",
-    "name": "Lyra Technology Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lyratechgroup",
-    "ats": "greenhouse",
-    "board": "lyratechgroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-m0dbathenextthingltd",
-    "name": "M0",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/m0dbathenextthingltd",
-    "ats": "greenhouse",
-    "board": "m0dbathenextthingltd",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-m9solutions",
-    "name": "M9 Solutions",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/m9solutions",
-    "ats": "greenhouse",
-    "board": "m9solutions",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mabl",
-    "name": "mabl",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mabl",
-    "ats": "greenhouse",
-    "board": "mabl",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-machinifyinc",
-    "name": "Machinify",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/machinifyinc",
-    "ats": "greenhouse",
-    "board": "machinifyinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-madisonlogicinc",
-    "name": "Madison Logic",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/madisonlogicinc",
-    "ats": "greenhouse",
-    "board": "madisonlogicinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-madisonreedcolorbar",
-    "name": "Madison Reed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/madisonreedcolorbar",
-    "ats": "greenhouse",
-    "board": "madisonreedcolorbar",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-magnolia",
-    "name": "Magnolia",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/magnolia",
-    "ats": "greenhouse",
-    "board": "magnolia",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-majorleaguebaseball",
-    "name": "Major League Baseball",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/majorleaguebaseball",
-    "ats": "greenhouse",
-    "board": "majorleaguebaseball",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-make",
-    "name": "Make",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/make",
-    "ats": "greenhouse",
-    "board": "make",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-makeawishamerica",
-    "name": "Make-A-Wish America",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/makeawishamerica",
-    "ats": "greenhouse",
-    "board": "makeawishamerica",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-malloryalexander",
-    "name": "Mallory Alexander International Logistics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/malloryalexander",
-    "ats": "greenhouse",
-    "board": "malloryalexander",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mammothbrands",
-    "name": "Mammoth Brands",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mammothbrands",
-    "ats": "greenhouse",
-    "board": "mammothbrands",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-manhattaninstituteforpolicyresearchinc",
-    "name": "Manhattan Institute for Policy Research, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/manhattaninstituteforpolicyresearchinc",
-    "ats": "greenhouse",
-    "board": "manhattaninstituteforpolicyresearchinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-manifest",
-    "name": "Manifest",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/manifest",
-    "ats": "greenhouse",
-    "board": "manifest",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-manifoldai",
-    "name": "Manifold AI",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/manifoldai",
-    "ats": "greenhouse",
-    "board": "manifoldai",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-manscaped",
-    "name": "MANSCAPED",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/manscaped",
-    "ats": "greenhouse",
-    "board": "manscaped",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mantrahealth",
-    "name": "Mantra Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mantrahealth",
-    "ats": "greenhouse",
-    "board": "mantrahealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-map",
-    "name": "MAP",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/map",
-    "ats": "greenhouse",
-    "board": "map",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-maplighttherapeutics",
-    "name": "MapLight Therapeutics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/maplighttherapeutics",
-    "ats": "greenhouse",
-    "board": "maplighttherapeutics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-maravailifesciences",
-    "name": "Maravai LifeSciences",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/maravailifesciences",
-    "ats": "greenhouse",
-    "board": "maravailifesciences",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-margaux",
-    "name": "Margaux",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/margaux",
-    "ats": "greenhouse",
-    "board": "margaux",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mariadbplc",
-    "name": "MariaDB plc",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mariadbplc",
-    "ats": "greenhouse",
-    "board": "mariadbplc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-marinomanagementllc",
-    "name": "Dalio Family Office",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/marinomanagementllc",
-    "ats": "greenhouse",
-    "board": "marinomanagementllc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mark43",
-    "name": "Mark43",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mark43",
-    "ats": "greenhouse",
-    "board": "mark43",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-marksman",
-    "name": "Marksman Security LLC",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/marksman",
-    "ats": "greenhouse",
-    "board": "marksman",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-marro",
-    "name": "Marro",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/marro",
-    "ats": "greenhouse",
-    "board": "marro",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-marscousg",
-    "name": "Mars & Co - New York City Area",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/marscousg",
-    "ats": "greenhouse",
-    "board": "marscousg",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-martellgrowthsolutions",
-    "name": "Martell Ventures",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/martellgrowthsolutions",
-    "ats": "greenhouse",
-    "board": "martellgrowthsolutions",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-marvelfusion",
-    "name": "Marvel Fusion",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/marvelfusion",
-    "ats": "greenhouse",
-    "board": "marvelfusion",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mastercontrol",
-    "name": "MasterControl",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mastercontrol",
-    "ats": "greenhouse",
-    "board": "mastercontrol",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-materialbank",
-    "name": "Material Bank",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/materialbank",
-    "ats": "greenhouse",
-    "board": "materialbank",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-matherintysons",
-    "name": "The Mather in Tysons",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/matherintysons",
-    "ats": "greenhouse",
-    "board": "matherintysons",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-matherplace",
-    "name": "Mather Place",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/matherplace",
-    "ats": "greenhouse",
-    "board": "matherplace",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-matic",
-    "name": "Matic",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/matic",
-    "ats": "greenhouse",
-    "board": "matic",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-matik",
-    "name": "Matik",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/matik",
-    "ats": "greenhouse",
-    "board": "matik",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-matteprojects",
-    "name": "MATTE PROJECTS",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/matteprojects",
-    "ats": "greenhouse",
-    "board": "matteprojects",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mattermost",
-    "name": "Mattermost",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mattermost",
-    "ats": "greenhouse",
-    "board": "mattermost",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-maven",
-    "name": "Maven",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/maven",
-    "ats": "greenhouse",
-    "board": "maven",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mavenclinic",
-    "name": "Maven Clinic",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mavenclinic",
-    "ats": "greenhouse",
-    "board": "mavenclinic",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mavenclinicproviders",
-    "name": "Maven Clinic 1099 Provider Network",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mavenclinicproviders",
-    "ats": "greenhouse",
-    "board": "mavenclinicproviders",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mavensecuritiesholdingltd",
-    "name": "Maven",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mavensecuritiesholdingltd",
-    "ats": "greenhouse",
-    "board": "mavensecuritiesholdingltd",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-maxcessinternational",
-    "name": "Maxcess International",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/maxcessinternational",
-    "ats": "greenhouse",
-    "board": "maxcessinternational",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-maymobility",
-    "name": "May Mobility",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/maymobility",
-    "ats": "greenhouse",
-    "board": "maymobility",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mazetherapeutics",
-    "name": "Maze Therapeutics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mazetherapeutics",
-    "ats": "greenhouse",
-    "board": "mazetherapeutics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mbooth",
-    "name": "M Booth",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mbooth",
-    "ats": "greenhouse",
-    "board": "mbooth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mboothhealth",
-    "name": "M Booth Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mboothhealth",
-    "ats": "greenhouse",
-    "board": "mboothhealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mcadams",
-    "name": "McAdams",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mcadams",
-    "ats": "greenhouse",
-    "board": "mcadams",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mcghealth",
-    "name": "MCG Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mcghealth",
-    "ats": "greenhouse",
-    "board": "mcghealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mdclarity",
-    "name": "MD Clarity",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mdclarity",
-    "ats": "greenhouse",
-    "board": "mdclarity",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medallion",
-    "name": "Medallion",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medallion",
-    "ats": "greenhouse",
-    "board": "medallion",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medallionakafirstlayerai",
-    "name": "Medallion",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medallionakafirstlayerai",
-    "ats": "greenhouse",
-    "board": "medallionakafirstlayerai",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medeanalytics",
-    "name": "MedeAnalytics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medeanalytics",
-    "ats": "greenhouse",
-    "board": "medeanalytics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medelitellc",
-    "name": "MedElite Group, LLC.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medelitellc",
-    "ats": "greenhouse",
-    "board": "medelitellc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mediabrands",
-    "name": "Omnicom Media",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mediabrands",
-    "ats": "greenhouse",
-    "board": "mediabrands",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medicalinformaticsengineering",
-    "name": "Medical Informatics Engineering/Enterprise Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medicalinformaticsengineering",
-    "ats": "greenhouse",
-    "board": "medicalinformaticsengineering",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medispend",
-    "name": "MediSpend",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medispend",
-    "ats": "greenhouse",
-    "board": "medispend",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medistrava",
-    "name": "MEDiSTRAVA",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medistrava",
-    "ats": "greenhouse",
-    "board": "medistrava",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-medsien",
-    "name": "Medsien",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/medsien",
-    "ats": "greenhouse",
-    "board": "medsien",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-megacorplogistics",
-    "name": "MegaCorp Logistics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/megacorplogistics",
-    "ats": "greenhouse",
-    "board": "megacorplogistics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mejuri",
-    "name": "Mejuri",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mejuri",
-    "ats": "greenhouse",
-    "board": "mejuri",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-meltplan",
-    "name": "Meltplan",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/meltplan",
-    "ats": "greenhouse",
-    "board": "meltplan",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-memglobal",
-    "name": "Mem Global",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/memglobal",
-    "ats": "greenhouse",
-    "board": "memglobal",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-memoryblue",
-    "name": "memoryBlue",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/memoryblue",
-    "ats": "greenhouse",
-    "board": "memoryblue",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-memx",
-    "name": "MEMX",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/memx",
-    "ats": "greenhouse",
-    "board": "memx",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mentalhealthcenterofdenver",
-    "name": "WellPower - All Jobs",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mentalhealthcenterofdenver",
-    "ats": "greenhouse",
-    "board": "mentalhealthcenterofdenver",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-merceradvisors",
-    "name": "Mercer Advisors",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/merceradvisors",
-    "ats": "greenhouse",
-    "board": "merceradvisors",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mercury",
-    "name": "Mercury",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mercury",
-    "ats": "greenhouse",
-    "board": "mercury",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mercyforanimals",
-    "name": "Mercy For Animals",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mercyforanimals",
-    "ats": "greenhouse",
-    "board": "mercyforanimals",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mergeworld",
-    "name": "MERGE",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mergeworld",
-    "ats": "greenhouse",
-    "board": "mergeworld",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-meridianpartners",
-    "name": "Meridian Partners",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/meridianpartners",
-    "ats": "greenhouse",
-    "board": "meridianpartners",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-meritamerica",
-    "name": "Merit America",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/meritamerica",
-    "ats": "greenhouse",
-    "board": "meritamerica",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-meriton",
-    "name": "Meriton",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/meriton",
-    "ats": "greenhouse",
-    "board": "meriton",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-meruhealth",
-    "name": "Meru Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/meruhealth",
-    "ats": "greenhouse",
-    "board": "meruhealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mesh",
-    "name": "Mesh",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mesh",
-    "ats": "greenhouse",
-    "board": "mesh",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metalab",
-    "name": "Metalab",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metalab",
-    "ats": "greenhouse",
-    "board": "metalab",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metoxinternationalinc",
-    "name": "MetOx International, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metoxinternationalinc",
-    "ats": "greenhouse",
-    "board": "metoxinternationalinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metron",
-    "name": "Metron",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metron",
-    "ats": "greenhouse",
-    "board": "metron",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metropolitancommercialbank",
-    "name": "Metropolitan Commercial Bank",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metropolitancommercialbank",
-    "ats": "greenhouse",
-    "board": "metropolitancommercialbank",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metrostarsystems",
-    "name": "MetroStar",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metrostarsystems",
-    "ats": "greenhouse",
-    "board": "metrostarsystems",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-metroveincenters",
-    "name": "Metro Vein Centers",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/metroveincenters",
-    "ats": "greenhouse",
-    "board": "metroveincenters",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mettel",
-    "name": "MetTel",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mettel",
-    "ats": "greenhouse",
-    "board": "mettel",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mewssystems",
-    "name": "Mews",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mewssystems",
-    "ats": "greenhouse",
-    "board": "mewssystems",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mgac",
-    "name": "MGAC",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mgac",
-    "ats": "greenhouse",
-    "board": "mgac",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mgproperties",
-    "name": "MG Properties",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mgproperties",
-    "ats": "greenhouse",
-    "board": "mgproperties",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mhi",
-    "name": "Myers-Holum",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mhi",
-    "ats": "greenhouse",
-    "board": "mhi",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-micoworks",
-    "name": "Mico",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/micoworks",
-    "ats": "greenhouse",
-    "board": "micoworks",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-microblink",
-    "name": "Microblink",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/microblink",
-    "ats": "greenhouse",
-    "board": "microblink",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-midihealth",
-    "name": "Midi Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/midihealth",
-    "ats": "greenhouse",
-    "board": "midihealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-midpenhousing",
-    "name": "MidPen Housing",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/midpenhousing",
-    "ats": "greenhouse",
-    "board": "midpenhousing",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mill",
-    "name": "Mill",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mill",
-    "ats": "greenhouse",
-    "board": "mill",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-millervein",
-    "name": "Miller Vein",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/millervein",
-    "ats": "greenhouse",
-    "board": "millervein",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-milliondollarbabyco",
-    "name": "Million Dollar Baby Co.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/milliondollarbabyco",
-    "ats": "greenhouse",
-    "board": "milliondollarbabyco",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mindgrub",
-    "name": "Mindgrub",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mindgrub",
-    "ats": "greenhouse",
-    "board": "mindgrub",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mindsquareag",
-    "name": "mindsquare AG",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mindsquareag",
-    "ats": "greenhouse",
-    "board": "mindsquareag",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mineralystherapeutics",
-    "name": "Mineralys Therapeutics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mineralystherapeutics",
-    "ats": "greenhouse",
-    "board": "mineralystherapeutics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-minio",
-    "name": "MinIO",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/minio",
-    "ats": "greenhouse",
-    "board": "minio",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-minitab",
-    "name": "Minitab",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/minitab",
-    "ats": "greenhouse",
-    "board": "minitab",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-minno",
-    "name": "Minno",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/minno",
-    "ats": "greenhouse",
-    "board": "minno",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mintel",
-    "name": "Mintel",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mintel",
-    "ats": "greenhouse",
-    "board": "mintel",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-miopartners",
-    "name": "MIO Partners",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/miopartners",
-    "ats": "greenhouse",
-    "board": "miopartners",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-miqdigital",
-    "name": "MiQ Digital",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/miqdigital",
-    "ats": "greenhouse",
-    "board": "miqdigital",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mirakl",
-    "name": "Mirakl",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mirakl",
-    "ats": "greenhouse",
-    "board": "mirakl",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mirakllabs",
-    "name": "Mirakl - Labs",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mirakllabs",
-    "ats": "greenhouse",
-    "board": "mirakllabs",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-miris",
-    "name": "Miris",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/miris",
-    "ats": "greenhouse",
-    "board": "miris",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mirumpharmaceuticals",
-    "name": "Mirum Pharmaceuticals",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mirumpharmaceuticals",
-    "ats": "greenhouse",
-    "board": "mirumpharmaceuticals",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-misfitsmarket",
-    "name": "Misfits Market",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/misfitsmarket",
-    "ats": "greenhouse",
-    "board": "misfitsmarket",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-missionlane",
-    "name": "Mission Lane",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/missionlane",
-    "ats": "greenhouse",
-    "board": "missionlane",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mitratech",
-    "name": "Mitratech",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mitratech",
-    "ats": "greenhouse",
-    "board": "mitratech",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mitsogoinc",
-    "name": "Mitsogo Inc",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mitsogoinc",
-    "ats": "greenhouse",
-    "board": "mitsogoinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mitsubishimotorsna",
-    "name": "Mitsubishi Motors North America, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mitsubishimotorsna",
-    "ats": "greenhouse",
-    "board": "mitsubishimotorsna",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mixmode",
-    "name": "MixMode",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mixmode",
-    "ats": "greenhouse",
-    "board": "mixmode",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mixpanel",
-    "name": "Mixpanel",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mixpanel",
-    "ats": "greenhouse",
-    "board": "mixpanel",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mixtiles",
-    "name": "Mixtiles",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mixtiles",
-    "ats": "greenhouse",
-    "board": "mixtiles",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mizzenandmain",
-    "name": "Mizzen+Main",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mizzenandmain",
-    "ats": "greenhouse",
-    "board": "mizzenandmain",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mks2technologies",
-    "name": "MKS2 Technologies",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mks2technologies",
-    "ats": "greenhouse",
-    "board": "mks2technologies",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mlbevents",
-    "name": "MLB (Job Board Only)",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mlbevents",
-    "ats": "greenhouse",
-    "board": "mlbevents",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mntn",
-    "name": "MNTN",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mntn",
-    "ats": "greenhouse",
-    "board": "mntn",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mobentertainment",
-    "name": "Mob Entertainment",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mobentertainment",
-    "ats": "greenhouse",
-    "board": "mobentertainment",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mobilityware",
-    "name": "MobilityWare",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mobilityware",
-    "ats": "greenhouse",
-    "board": "mobilityware",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mobsquad",
-    "name": "MobSquad",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mobsquad",
-    "ats": "greenhouse",
-    "board": "mobsquad",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mochihealth",
-    "name": "Mochi Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mochihealth",
-    "ats": "greenhouse",
-    "board": "mochihealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moderawealthmanagement",
-    "name": "Modera Wealth Management",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moderawealthmanagement",
-    "ats": "greenhouse",
-    "board": "moderawealthmanagement",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-modernhealth",
-    "name": "Modern Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/modernhealth",
-    "ats": "greenhouse",
-    "board": "modernhealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-modulrfinance",
-    "name": "Modulr",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/modulrfinance",
-    "ats": "greenhouse",
-    "board": "modulrfinance",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mogli",
-    "name": "Mogli Technologies",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mogli",
-    "ats": "greenhouse",
-    "board": "mogli",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moia",
-    "name": "MOIA GmbH",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moia",
-    "ats": "greenhouse",
-    "board": "moia",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mojangab",
-    "name": "Mojang Studios",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mojangab",
-    "ats": "greenhouse",
-    "board": "mojangab",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moloco",
-    "name": "Moloco",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moloco",
-    "ats": "greenhouse",
-    "board": "moloco",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moltonbrown",
-    "name": "Molton Brown",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moltonbrown",
-    "ats": "greenhouse",
-    "board": "moltonbrown",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-momentumfinancialservicesgroup",
-    "name": "Momentum Financial Services Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/momentumfinancialservicesgroup",
-    "ats": "greenhouse",
-    "board": "momentumfinancialservicesgroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moneyherogroup",
-    "name": "MoneyHero Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moneyherogroup",
-    "ats": "greenhouse",
-    "board": "moneyherogroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mongodb",
-    "name": "MongoDB",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mongodb",
-    "ats": "greenhouse",
-    "board": "mongodb",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moniepoint",
-    "name": "Moniepoint",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moniepoint",
-    "ats": "greenhouse",
-    "board": "moniepoint",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monks",
-    "name": "Monks",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monks",
-    "ats": "greenhouse",
-    "board": "monks",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monocl",
-    "name": "Definitive Healthcare, Sweden",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monocl",
-    "ats": "greenhouse",
-    "board": "monocl",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monumentalsports",
-    "name": "Monumental Sports & Entertainment",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monumentalsports",
-    "ats": "greenhouse",
-    "board": "monumentalsports",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monumentsoftwareinc",
-    "name": "Monument Software, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monumentsoftwareinc",
-    "ats": "greenhouse",
-    "board": "monumentsoftwareinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monzo",
-    "name": "Monzo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monzo",
-    "ats": "greenhouse",
-    "board": "monzo",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-monzoreferrals",
-    "name": "Referrals Only",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/monzoreferrals",
-    "ats": "greenhouse",
-    "board": "monzoreferrals",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moodhealth",
-    "name": "Mood Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moodhealth",
-    "ats": "greenhouse",
-    "board": "moodhealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moonfare",
-    "name": "Moonfare",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moonfare",
-    "ats": "greenhouse",
-    "board": "moonfare",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moonlite",
-    "name": "Moonlite",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moonlite",
-    "ats": "greenhouse",
-    "board": "moonlite",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-morganfranklinconsultingllc",
-    "name": "Highspring",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/morganfranklinconsultingllc",
-    "ats": "greenhouse",
-    "board": "morganfranklinconsultingllc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-morganmorganjobsapplynow",
-    "name": "Morgan & Morgan, P.A.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/morganmorganjobsapplynow",
-    "ats": "greenhouse",
-    "board": "morganmorganjobsapplynow",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-morsecorp",
-    "name": "MORSE Corp",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/morsecorp",
-    "ats": "greenhouse",
-    "board": "morsecorp",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mossnewyorkllc",
-    "name": "Moss New York LLC",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mossnewyorkllc",
-    "ats": "greenhouse",
-    "board": "mossnewyorkllc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-motifneurotech",
-    "name": "Motif Neurotech",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/motifneurotech",
-    "ats": "greenhouse",
-    "board": "motifneurotech",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-motional",
-    "name": "Motional",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/motional",
-    "ats": "greenhouse",
-    "board": "motional",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-motivity",
-    "name": "Motivity",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/motivity",
-    "ats": "greenhouse",
-    "board": "motivity",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-motus",
-    "name": "Motus",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/motus",
-    "ats": "greenhouse",
-    "board": "motus",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-movableink",
-    "name": "Movable Ink",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/movableink",
-    "ats": "greenhouse",
-    "board": "movableink",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-movementstrategy",
-    "name": "Movement Strategy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/movementstrategy",
-    "ats": "greenhouse",
-    "board": "movementstrategy",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moversshakers",
-    "name": "Movers+Shakers",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moversshakers",
-    "ats": "greenhouse",
-    "board": "moversshakers",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-moxehealth",
-    "name": "Moxe",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/moxehealth",
-    "ats": "greenhouse",
-    "board": "moxehealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mozilla",
-    "name": "Mozilla",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mozilla",
-    "ats": "greenhouse",
-    "board": "mozilla",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mrbeastyoutube",
-    "name": "MrBeast",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mrbeastyoutube",
-    "ats": "greenhouse",
-    "board": "mrbeastyoutube",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mthreerecruitingportal",
-    "name": "mthree Recruiting Portal",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mthreerecruitingportal",
-    "ats": "greenhouse",
-    "board": "mthreerecruitingportal",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-muckrack",
-    "name": "Muck Rack",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/muckrack",
-    "ats": "greenhouse",
-    "board": "muckrack",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mullerinc",
-    "name": "Muller, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mullerinc",
-    "ats": "greenhouse",
-    "board": "mullerinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-multiquip",
-    "name": "Multiquip",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/multiquip",
-    "ats": "greenhouse",
-    "board": "multiquip",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-muonspace",
-    "name": "Muon Space",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/muonspace",
-    "ats": "greenhouse",
-    "board": "muonspace",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-murad",
-    "name": "Murad",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/murad",
-    "ats": "greenhouse",
-    "board": "murad",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-murj",
-    "name": "Murj",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/murj",
-    "ats": "greenhouse",
-    "board": "murj",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-mw-tech-grad",
-    "name": "Marshall Wace - Graduate & Associate roles",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/mw-tech-grad",
-    "ats": "greenhouse",
-    "board": "mw-tech-grad",
-    "discovered": true
-  },
-  {
-    "id": "ashby-machinify",
-    "name": "Machinify",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/machinify",
-    "ats": "ashby",
-    "board": "machinify",
-    "discovered": true
-  },
-  {
     "id": "lever-ion",
     "name": "Ion",
     "category": "公开招聘企业",
@@ -38073,46 +36093,6 @@
     "discovered": true
   },
   {
-    "id": "lever-manifest",
-    "name": "Manifest",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/manifest",
-    "ats": "lever",
-    "board": "manifest",
-    "discovered": true
-  },
-  {
-    "id": "lever-mattermost",
-    "name": "Mattermost",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/mattermost",
-    "ats": "lever",
-    "board": "mattermost",
-    "discovered": true
-  },
-  {
-    "id": "lever-mixtiles",
-    "name": "Mixtiles",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/mixtiles",
-    "ats": "lever",
-    "board": "mixtiles",
-    "discovered": true
-  },
-  {
-    "id": "lever-motional",
-    "name": "Motional",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/motional",
-    "ats": "lever",
-    "board": "motional",
-    "discovered": true
-  },
-  {
     "id": "lever-postera",
     "name": "Postera",
     "category": "公开招聘企业",
@@ -38130,6 +36110,126 @@
     "official": "https://jobs.lever.co/resilinc",
     "ats": "lever",
     "board": "resilinc",
+    "discovered": true
+  },
+  {
+    "id": "ashby-katana",
+    "name": "Katana",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/katana",
+    "ats": "ashby",
+    "board": "katana",
+    "discovered": true
+  },
+  {
+    "id": "ashby-lancedb",
+    "name": "Lancedb",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/lancedb",
+    "ats": "ashby",
+    "board": "lancedb",
+    "discovered": true
+  },
+  {
+    "id": "lever-alice-bob",
+    "name": "Alice Bob",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/alice-bob",
+    "ats": "lever",
+    "board": "alice-bob",
+    "discovered": true
+  },
+  {
+    "id": "lever-geocomply-2",
+    "name": "Geocomply 2",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/geocomply-2",
+    "ats": "lever",
+    "board": "geocomply-2",
+    "discovered": true
+  },
+  {
+    "id": "lever-houzz",
+    "name": "Houzz",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/houzz",
+    "ats": "lever",
+    "board": "houzz",
+    "discovered": true
+  },
+  {
+    "id": "lever-incorta",
+    "name": "Incorta",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/incorta",
+    "ats": "lever",
+    "board": "incorta",
+    "discovered": true
+  },
+  {
+    "id": "lever-justwatch",
+    "name": "Justwatch",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/justwatch",
+    "ats": "lever",
+    "board": "justwatch",
+    "discovered": true
+  },
+  {
+    "id": "lever-protectenvironmental",
+    "name": "Protectenvironmental",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/protectenvironmental",
+    "ats": "lever",
+    "board": "protectenvironmental",
+    "discovered": true
+  },
+  {
+    "id": "lever-scale3c",
+    "name": "Scale3C",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/scale3c",
+    "ats": "lever",
+    "board": "scale3c",
+    "discovered": true
+  },
+  {
+    "id": "lever-teramind",
+    "name": "Teramind",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/teramind",
+    "ats": "lever",
+    "board": "teramind",
+    "discovered": true
+  },
+  {
+    "id": "lever-tsmg",
+    "name": "Tsmg",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/tsmg",
+    "ats": "lever",
+    "board": "tsmg",
+    "discovered": true
+  },
+  {
+    "id": "lever-viseven",
+    "name": "Viseven",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/viseven",
+    "ats": "lever",
+    "board": "viseven",
     "discovered": true
   }
 ]
