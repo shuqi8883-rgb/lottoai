@@ -3333,16 +3333,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-bethesdahealthgroup",
-    "name": "Bethesda Health Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/bethesdahealthgroup",
-    "ats": "greenhouse",
-    "board": "bethesdahealthgroup",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-betsson",
     "name": "Betsson Group",
     "category": "公开招聘企业",
@@ -8130,16 +8120,6 @@
     "official": "https://jobs.ashbyhq.com/change",
     "ats": "ashby",
     "board": "change",
-    "discovered": true
-  },
-  {
-    "id": "ashby-charthop",
-    "name": "Charthop",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/charthop",
-    "ats": "ashby",
-    "board": "charthop",
     "discovered": true
   },
   {
@@ -29543,16 +29523,6 @@
     "discovered": true
   },
   {
-    "id": "lever-xsolla",
-    "name": "Xsolla",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/xsolla",
-    "ats": "lever",
-    "board": "xsolla",
-    "discovered": true
-  },
-  {
     "id": "ashby-gecko-robotics",
     "name": "Gecko Robotics",
     "category": "公开招聘企业",
@@ -32453,16 +32423,6 @@
     "discovered": true
   },
   {
-    "id": "lever-cgsfederal",
-    "name": "Cgsfederal",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/cgsfederal",
-    "ats": "lever",
-    "board": "cgsfederal",
-    "discovered": true
-  },
-  {
     "id": "lever-guild",
     "name": "Guild",
     "category": "公开招聘企业",
@@ -32630,16 +32590,6 @@
     "official": "https://boards.greenhouse.io/aiedu",
     "ats": "greenhouse",
     "board": "aiedu",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-aippublishing",
-    "name": "AIP Publishing",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/aippublishing",
-    "ats": "greenhouse",
-    "board": "aippublishing",
     "discovered": true
   },
   {
@@ -35783,296 +35733,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-logos",
-    "name": "Logos",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/logos",
-    "ats": "greenhouse",
-    "board": "logos",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lokainc",
-    "name": "Loka, Inc",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lokainc",
-    "ats": "greenhouse",
-    "board": "lokainc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lokajobs",
-    "name": "Loka® Inc",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lokajobs",
-    "ats": "greenhouse",
-    "board": "lokajobs",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lokalise",
-    "name": "Lokalise",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lokalise",
-    "ats": "greenhouse",
-    "board": "lokalise",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lolablankets",
-    "name": "Lola Blankets",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lolablankets",
-    "ats": "greenhouse",
-    "board": "lolablankets",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lotlinx",
-    "name": "Lotlinx",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lotlinx",
-    "ats": "greenhouse",
-    "board": "lotlinx",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lottebiologicsusallc",
-    "name": "LOTTE BIOLOGICS USA, LLC",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lottebiologicsusallc",
-    "ats": "greenhouse",
-    "board": "lottebiologicsusallc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-loyal",
-    "name": "Loyal",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/loyal",
-    "ats": "greenhouse",
-    "board": "loyal",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-loyal36",
-    "name": "Loyal",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/loyal36",
-    "ats": "greenhouse",
-    "board": "loyal36",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lpc",
-    "name": "Lincoln Property Company",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lpc",
-    "ats": "greenhouse",
-    "board": "lpc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-ltkuk",
-    "name": "LTK UK",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/ltkuk",
-    "ats": "greenhouse",
-    "board": "ltkuk",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lts",
-    "name": "LTS",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lts",
-    "ats": "greenhouse",
-    "board": "lts",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-ltse",
-    "name": "LTSE",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/ltse",
-    "ats": "greenhouse",
-    "board": "ltse",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lucanetgroup",
-    "name": "Lucanet Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lucanetgroup",
-    "ats": "greenhouse",
-    "board": "lucanetgroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lucenia",
-    "name": "Lucenia Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lucenia",
-    "ats": "greenhouse",
-    "board": "lucenia",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lucidmotors",
-    "name": "Lucid Motors",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lucidmotors",
-    "ats": "greenhouse",
-    "board": "lucidmotors",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lucidsoftware",
-    "name": "Lucid Software",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lucidsoftware",
-    "ats": "greenhouse",
-    "board": "lucidsoftware",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lucidsoftwareextra",
-    "name": "Lucid Software - Extra Job Board",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lucidsoftwareextra",
-    "ats": "greenhouse",
-    "board": "lucidsoftwareextra",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-ludiaconsulting",
-    "name": "Ludia Consulting",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/ludiaconsulting",
-    "ats": "greenhouse",
-    "board": "ludiaconsulting",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumahealth",
-    "name": "Luma Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumahealth",
-    "ats": "greenhouse",
-    "board": "lumahealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumbermens",
-    "name": "Lumbermen's",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumbermens",
-    "ats": "greenhouse",
-    "board": "lumbermens",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumimeds",
-    "name": "Lumimeds",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumimeds",
-    "ats": "greenhouse",
-    "board": "lumimeds",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-luminishealth",
-    "name": "Luminis Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/luminishealth",
-    "ats": "greenhouse",
-    "board": "luminishealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumos",
-    "name": "Lumos",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumos",
-    "ats": "greenhouse",
-    "board": "lumos",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumosassociates",
-    "name": "Lumos & Associates",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumosassociates",
-    "ats": "greenhouse",
-    "board": "lumosassociates",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lumosfiber",
-    "name": "Lumos",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lumosfiber",
-    "ats": "greenhouse",
-    "board": "lumosfiber",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lunarenergy",
-    "name": "Lunar Energy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lunarenergy",
-    "ats": "greenhouse",
-    "board": "lunarenergy",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-luno",
-    "name": "Luno",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/luno",
-    "ats": "greenhouse",
-    "board": "luno",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-lush",
-    "name": "Lush Handmade Cosmetics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/lush",
-    "ats": "greenhouse",
-    "board": "lush",
-    "discovered": true
-  },
-  {
     "id": "lever-ion",
     "name": "Ion",
     "category": "公开招聘企业",
@@ -36230,6 +35890,256 @@
     "official": "https://jobs.lever.co/viseven",
     "ats": "lever",
     "board": "viseven",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-goody",
+    "name": "Goody",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-acds",
+    "name": "Acds",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/acds",
+    "ats": "lever",
+    "board": "acds",
+    "discovered": true
+  },
+  {
+    "id": "lever-allegiantair",
+    "name": "Allegiantair",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/allegiantair",
+    "ats": "lever",
+    "board": "allegiantair",
+    "discovered": true
+  },
+  {
+    "id": "lever-bannerbank",
+    "name": "Bannerbank",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/bannerbank",
+    "ats": "lever",
+    "board": "bannerbank",
+    "discovered": true
+  },
+  {
+    "id": "lever-carolinacenterforaba",
+    "name": "Carolinacenterforaba",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/carolinacenterforaba",
+    "ats": "lever",
+    "board": "carolinacenterforaba",
+    "discovered": true
+  },
+  {
+    "id": "lever-collabora",
+    "name": "Collabora",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/collabora",
+    "ats": "lever",
+    "board": "collabora",
+    "discovered": true
+  },
+  {
+    "id": "lever-crypto",
+    "name": "Crypto",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/crypto",
+    "ats": "lever",
+    "board": "crypto",
+    "discovered": true
+  },
+  {
+    "id": "lever-destinationknot",
+    "name": "Destinationknot",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/destinationknot",
+    "ats": "lever",
+    "board": "destinationknot",
+    "discovered": true
+  },
+  {
+    "id": "lever-ghj",
+    "name": "Ghj",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/ghj",
+    "ats": "lever",
+    "board": "ghj",
+    "discovered": true
+  },
+  {
+    "id": "lever-gopuff",
+    "name": "Gopuff",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/gopuff",
+    "ats": "lever",
+    "board": "gopuff",
+    "discovered": true
+  },
+  {
+    "id": "lever-gorh",
+    "name": "Gorh",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/gorh",
+    "ats": "lever",
+    "board": "gorh",
+    "discovered": true
+  },
+  {
+    "id": "lever-grailbio",
+    "name": "Grailbio",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/grailbio",
+    "ats": "lever",
+    "board": "grailbio",
+    "discovered": true
+  },
+  {
+    "id": "lever-hightechhigh",
+    "name": "Hightechhigh",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/hightechhigh",
+    "ats": "lever",
+    "board": "hightechhigh",
+    "discovered": true
+  },
+  {
+    "id": "lever-intersect",
+    "name": "Intersect",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/intersect",
+    "ats": "lever",
+    "board": "intersect",
+    "discovered": true
+  },
+  {
+    "id": "lever-isee",
+    "name": "Isee",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/isee",
+    "ats": "lever",
+    "board": "isee",
+    "discovered": true
+  },
+  {
+    "id": "lever-ispace-inc",
+    "name": "Ispace Inc",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/ispace-inc",
+    "ats": "lever",
+    "board": "ispace-inc",
+    "discovered": true
+  },
+  {
+    "id": "lever-lifestance",
+    "name": "Lifestance",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/lifestance",
+    "ats": "lever",
+    "board": "lifestance",
+    "discovered": true
+  },
+  {
+    "id": "lever-lsaweb",
+    "name": "Lsaweb",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/lsaweb",
+    "ats": "lever",
+    "board": "lsaweb",
+    "discovered": true
+  },
+  {
+    "id": "lever-mantisinnovation",
+    "name": "Mantisinnovation",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/mantisinnovation",
+    "ats": "lever",
+    "board": "mantisinnovation",
+    "discovered": true
+  },
+  {
+    "id": "lever-microvision",
+    "name": "Microvision",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/microvision",
+    "ats": "lever",
+    "board": "microvision",
+    "discovered": true
+  },
+  {
+    "id": "lever-miteksystems-2",
+    "name": "Miteksystems 2",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/miteksystems-2",
+    "ats": "lever",
+    "board": "miteksystems-2",
+    "discovered": true
+  },
+  {
+    "id": "lever-paytmpayments",
+    "name": "Paytmpayments",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/paytmpayments",
+    "ats": "lever",
+    "board": "paytmpayments",
+    "discovered": true
+  },
+  {
+    "id": "lever-usasurveyjob",
+    "name": "Usasurveyjob",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/usasurveyjob",
+    "ats": "lever",
+    "board": "usasurveyjob",
+    "discovered": true
+  },
+  {
+    "id": "lever-walkerconsultants",
+    "name": "Walkerconsultants",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/walkerconsultants",
+    "ats": "lever",
+    "board": "walkerconsultants",
     "discovered": true
   }
 ]
