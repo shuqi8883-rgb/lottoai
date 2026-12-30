@@ -7023,16 +7023,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-asteriai",
-    "name": "Asteriai",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/asteriai",
-    "ats": "ashby",
-    "board": "asteriai",
-    "discovered": true
-  },
-  {
     "id": "ashby-astra",
     "name": "Astra",
     "category": "公开招聘企业",
@@ -16023,16 +16013,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-shook",
-    "name": "Shook",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/shook",
-    "ats": "ashby",
-    "board": "shook",
-    "discovered": true
-  },
-  {
     "id": "ashby-shortstory",
     "name": "Shortstory",
     "category": "公开招聘企业",
@@ -21013,16 +20993,6 @@
     "discovered": true
   },
   {
-    "id": "lever-galepartners",
-    "name": "Galepartners",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/galepartners",
-    "ats": "lever",
-    "board": "galepartners",
-    "discovered": true
-  },
-  {
     "id": "lever-galvanick",
     "name": "Galvanick",
     "category": "公开招聘企业",
@@ -21623,16 +21593,6 @@
     "discovered": true
   },
   {
-    "id": "lever-kariusdx",
-    "name": "Kariusdx",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/kariusdx",
-    "ats": "lever",
-    "board": "kariusdx",
-    "discovered": true
-  },
-  {
     "id": "lever-karmacheck",
     "name": "Karmacheck",
     "category": "公开招聘企业",
@@ -21773,16 +21733,6 @@
     "discovered": true
   },
   {
-    "id": "lever-launchsquad",
-    "name": "Launchsquad",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/launchsquad",
-    "ats": "lever",
-    "board": "launchsquad",
-    "discovered": true
-  },
-  {
     "id": "lever-leadbank",
     "name": "Leadbank",
     "category": "公开招聘企业",
@@ -21840,16 +21790,6 @@
     "official": "https://jobs.lever.co/levelup",
     "ats": "lever",
     "board": "levelup",
-    "discovered": true
-  },
-  {
-    "id": "lever-liatrio",
-    "name": "Liatrio",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/liatrio",
-    "ats": "lever",
-    "board": "liatrio",
     "discovered": true
   },
   {
@@ -21953,16 +21893,6 @@
     "discovered": true
   },
   {
-    "id": "lever-lumiq-learn",
-    "name": "Lumiq Learn",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lumiq-learn",
-    "ats": "lever",
-    "board": "lumiq-learn",
-    "discovered": true
-  },
-  {
     "id": "lever-lumotive",
     "name": "Lumotive",
     "category": "公开招聘企业",
@@ -22000,16 +21930,6 @@
     "official": "https://jobs.lever.co/lvs1",
     "ats": "lever",
     "board": "lvs1",
-    "discovered": true
-  },
-  {
-    "id": "lever-lwolf",
-    "name": "Lwolf",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lwolf",
-    "ats": "lever",
-    "board": "lwolf",
     "discovered": true
   },
   {
@@ -22530,16 +22450,6 @@
     "official": "https://jobs.lever.co/notabene",
     "ats": "lever",
     "board": "notabene",
-    "discovered": true
-  },
-  {
-    "id": "lever-novaspace",
-    "name": "Novaspace",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/novaspace",
-    "ats": "lever",
-    "board": "novaspace",
     "discovered": true
   },
   {
@@ -23710,16 +23620,6 @@
     "official": "https://jobs.lever.co/shakudo",
     "ats": "lever",
     "board": "shakudo",
-    "discovered": true
-  },
-  {
-    "id": "lever-shopback-2",
-    "name": "Shopback 2",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/shopback-2",
-    "ats": "lever",
-    "board": "shopback-2",
     "discovered": true
   },
   {
@@ -30293,16 +30193,6 @@
     "discovered": true
   },
   {
-    "id": "lever-agile-defense",
-    "name": "Agile Defense",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/agile-defense",
-    "ats": "lever",
-    "board": "agile-defense",
-    "discovered": true
-  },
-  {
     "id": "lever-crossfit",
     "name": "Crossfit",
     "category": "公开招聘企业",
@@ -35983,16 +35873,6 @@
     "discovered": true
   },
   {
-    "id": "lever-lsaweb",
-    "name": "Lsaweb",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lsaweb",
-    "ats": "lever",
-    "board": "lsaweb",
-    "discovered": true
-  },
-  {
     "id": "lever-mantisinnovation",
     "name": "Mantisinnovation",
     "category": "公开招聘企业",
@@ -36020,16 +35900,6 @@
     "official": "https://jobs.lever.co/miteksystems-2",
     "ats": "lever",
     "board": "miteksystems-2",
-    "discovered": true
-  },
-  {
-    "id": "lever-paytmpayments",
-    "name": "Paytmpayments",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/paytmpayments",
-    "ats": "lever",
-    "board": "paytmpayments",
     "discovered": true
   },
   {
@@ -36090,6 +35960,616 @@
     "official": "https://jobs.lever.co/collabora",
     "ats": "lever",
     "board": "collabora",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-autods",
+    "name": "AutoDS",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/autods",
+    "ats": "greenhouse",
+    "board": "autods",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-autoscout24",
+    "name": "AutoScout24",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/autoscout24",
+    "ats": "greenhouse",
+    "board": "autoscout24",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-avantium",
+    "name": "Avantium",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/avantium",
+    "ats": "greenhouse",
+    "board": "avantium",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-axontalentcommunity",
+    "name": "Join Our Talent Community",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/axontalentcommunity",
+    "ats": "greenhouse",
+    "board": "axontalentcommunity",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-azragamesoa",
+    "name": "Azra Games - Open Application",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/azragamesoa",
+    "ats": "greenhouse",
+    "board": "azragamesoa",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-baselayer",
+    "name": "Baselayer",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/baselayer",
+    "ats": "greenhouse",
+    "board": "baselayer",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-bertramcapitalmanagement",
+    "name": "Bertram Capital Management",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/bertramcapitalmanagement",
+    "ats": "greenhouse",
+    "board": "bertramcapitalmanagement",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blab",
+    "name": "B Lab",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blab",
+    "ats": "greenhouse",
+    "board": "blab",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blastpoint",
+    "name": "BlastPoint",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blastpoint",
+    "ats": "greenhouse",
+    "board": "blastpoint",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blend",
+    "name": "Blend",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blend",
+    "ats": "greenhouse",
+    "board": "blend",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-bluecurrent",
+    "name": "Blue Current",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/bluecurrent",
+    "ats": "greenhouse",
+    "board": "bluecurrent",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-blumira",
+    "name": "Blumira",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/blumira",
+    "ats": "greenhouse",
+    "board": "blumira",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-bmnt",
+    "name": "BMNT",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/bmnt",
+    "ats": "greenhouse",
+    "board": "bmnt",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-bpd",
+    "name": "BPD",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/bpd",
+    "ats": "greenhouse",
+    "board": "bpd",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-braincorporation",
+    "name": "Brain Corp",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/braincorporation",
+    "ats": "greenhouse",
+    "board": "braincorporation",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-brainpop",
+    "name": "BrainPOP",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/brainpop",
+    "ats": "greenhouse",
+    "board": "brainpop",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-brandwatch",
+    "name": "Brandwatch",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/brandwatch",
+    "ats": "greenhouse",
+    "board": "brandwatch",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-brightnetwork",
+    "name": "Bright Network",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/brightnetwork",
+    "ats": "greenhouse",
+    "board": "brightnetwork",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-brinqa",
+    "name": "Brinqa",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/brinqa",
+    "ats": "greenhouse",
+    "board": "brinqa",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-btig27",
+    "name": "BTIG",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/btig27",
+    "ats": "greenhouse",
+    "board": "btig27",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-buildingdecarbonizationcoalition",
+    "name": "Building Decarbonization Coalition",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/buildingdecarbonizationcoalition",
+    "ats": "greenhouse",
+    "board": "buildingdecarbonizationcoalition",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-burrislogistics",
+    "name": "Burris Logistics",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/burrislogistics",
+    "ats": "greenhouse",
+    "board": "burrislogistics",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-buzzfeed",
+    "name": "Employment Opportunities at BuzzFeed, Inc.",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/buzzfeed",
+    "ats": "greenhouse",
+    "board": "buzzfeed",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-c3iot",
+    "name": "C3 AI",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/c3iot",
+    "ats": "greenhouse",
+    "board": "c3iot",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-caliberhealth",
+    "name": "Caliber Healthcare Solutions",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/caliberhealth",
+    "ats": "greenhouse",
+    "board": "caliberhealth",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-candidly",
+    "name": "Candidly",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/candidly",
+    "ats": "greenhouse",
+    "board": "candidly",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-canto",
+    "name": "Canto",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/canto",
+    "ats": "greenhouse",
+    "board": "canto",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-capellaspace",
+    "name": "Capella Space",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/capellaspace",
+    "ats": "greenhouse",
+    "board": "capellaspace",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-carbonchain",
+    "name": "CarbonChain",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/carbonchain",
+    "ats": "greenhouse",
+    "board": "carbonchain",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careersatkokua",
+    "name": "Careers at Kokua",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careersatkokua",
+    "ats": "greenhouse",
+    "board": "careersatkokua",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careersday",
+    "name": "Cloudflare Events",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careersday",
+    "ats": "greenhouse",
+    "board": "careersday",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careerteam",
+    "name": "Career Team",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careerteam",
+    "ats": "greenhouse",
+    "board": "careerteam",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careervillage",
+    "name": "CareerVillage.org",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careervillage",
+    "ats": "greenhouse",
+    "board": "careervillage",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-carefeed",
+    "name": "Carefeed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/carefeed",
+    "ats": "greenhouse",
+    "board": "carefeed",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-careportalinc",
+    "name": "Cedar",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/careportalinc",
+    "ats": "greenhouse",
+    "board": "careportalinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cargomatic",
+    "name": "Cargomatic",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cargomatic",
+    "ats": "greenhouse",
+    "board": "cargomatic",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cargurus",
+    "name": "CarGurus",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cargurus",
+    "ats": "greenhouse",
+    "board": "cargurus",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cariadinc",
+    "name": "CARIAD, Inc.",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cariadinc",
+    "ats": "greenhouse",
+    "board": "cariadinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-caribou",
+    "name": "Caribou Financial",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/caribou",
+    "ats": "greenhouse",
+    "board": "caribou",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cariboubiosciencesinc",
+    "name": "Caribou Biosciences, Inc.",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cariboubiosciencesinc",
+    "ats": "greenhouse",
+    "board": "cariboubiosciencesinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-caronsale",
+    "name": "CarOnSale",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/caronsale",
+    "ats": "greenhouse",
+    "board": "caronsale",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-carrotfertility",
+    "name": "Carrot",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/carrotfertility",
+    "ats": "greenhouse",
+    "board": "carrotfertility",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-carta",
+    "name": "Carta",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/carta",
+    "ats": "greenhouse",
+    "board": "carta",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cartahealthcare",
+    "name": "Carta Healthcare",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cartahealthcare",
+    "ats": "greenhouse",
+    "board": "cartahealthcare",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-carvana",
+    "name": "Carvana",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/carvana",
+    "ats": "greenhouse",
+    "board": "carvana",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cascadeloans",
+    "name": "Cascade Financial Services",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cascadeloans",
+    "ats": "greenhouse",
+    "board": "cascadeloans",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-casechek",
+    "name": "Casechek",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/casechek",
+    "ats": "greenhouse",
+    "board": "casechek",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-caseguard",
+    "name": "CaseGuard",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/caseguard",
+    "ats": "greenhouse",
+    "board": "caseguard",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-casetify",
+    "name": "CASETiFY",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/casetify",
+    "ats": "greenhouse",
+    "board": "casetify",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-castaigroupinc",
+    "name": "Cast AI",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/castaigroupinc",
+    "ats": "greenhouse",
+    "board": "castaigroupinc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-catapultsports",
+    "name": "Catapult Sports",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/catapultsports",
+    "ats": "greenhouse",
+    "board": "catapultsports",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-catawiki",
+    "name": "Catawiki",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/catawiki",
+    "ats": "greenhouse",
+    "board": "catawiki",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-catchcreationllc",
+    "name": "Catch Creation, LLC",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/catchcreationllc",
+    "ats": "greenhouse",
+    "board": "catchcreationllc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-catonetworks",
+    "name": "Cato Networks",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/catonetworks",
+    "ats": "greenhouse",
+    "board": "catonetworks",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-caylent",
+    "name": "Caylent",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/caylent",
+    "ats": "greenhouse",
+    "board": "caylent",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cayuse",
+    "name": "Cayuse",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cayuse",
+    "ats": "greenhouse",
+    "board": "cayuse",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-cc",
+    "name": "Climate Corps",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/cc",
+    "ats": "greenhouse",
+    "board": "cc",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-ccah",
+    "name": "Central California Alliance for Health",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/ccah",
+    "ats": "greenhouse",
+    "board": "ccah",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-celigo",
+    "name": "Celigo",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/celigo",
+    "ats": "greenhouse",
+    "board": "celigo",
+    "discovered": true
+  },
+  {
+    "id": "ashby-inflectionio",
+    "name": "Inflectionio",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.ashbyhq.com/inflectionio",
+    "ats": "ashby",
+    "board": "inflectionio",
+    "discovered": true
+  },
+  {
+    "id": "lever-carta",
+    "name": "Carta",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/carta",
+    "ats": "lever",
+    "board": "carta",
     "discovered": true
   }
 ]
