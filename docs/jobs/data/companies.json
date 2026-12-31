@@ -13873,16 +13873,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-ostrom",
-    "name": "Ostrom",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/ostrom",
-    "ats": "ashby",
-    "board": "ostrom",
-    "discovered": true
-  },
-  {
     "id": "ashby-oumi",
     "name": "Oumi",
     "category": "公开招聘企业",
@@ -19330,16 +19320,6 @@
     "official": "https://jobs.lever.co/barbaricum",
     "ats": "lever",
     "board": "barbaricum",
-    "discovered": true
-  },
-  {
-    "id": "lever-basis",
-    "name": "Basis",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/basis",
-    "ats": "lever",
-    "board": "basis",
     "discovered": true
   },
   {
@@ -28083,16 +28063,6 @@
     "discovered": true
   },
   {
-    "id": "lever-quenchwater",
-    "name": "Quenchwater",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/quenchwater",
-    "ats": "lever",
-    "board": "quenchwater",
-    "discovered": true
-  },
-  {
     "id": "ashby-fruitist",
     "name": "Fruitist",
     "category": "公开招聘企业",
@@ -34263,16 +34233,6 @@
     "discovered": true
   },
   {
-    "id": "lever-gopuff",
-    "name": "Gopuff",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/gopuff",
-    "ats": "lever",
-    "board": "gopuff",
-    "discovered": true
-  },
-  {
     "id": "lever-gorh",
     "name": "Gorh",
     "category": "公开招聘企业",
@@ -34473,16 +34433,6 @@
     "discovered": true
   },
   {
-    "id": "ashby-stickermule",
-    "name": "Stickermule",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.ashbyhq.com/stickermule",
-    "ats": "ashby",
-    "board": "stickermule",
-    "discovered": true
-  },
-  {
     "id": "lever-agile-defense",
     "name": "Agile Defense",
     "category": "公开招聘企业",
@@ -34590,16 +34540,6 @@
     "official": "https://jobs.lever.co/shopback-2",
     "ats": "lever",
     "board": "shopback-2",
-    "discovered": true
-  },
-  {
-    "id": "lever-stickermule",
-    "name": "Stickermule",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/stickermule",
-    "ats": "lever",
-    "board": "stickermule",
     "discovered": true
   },
   {
@@ -34940,16 +34880,6 @@
     "official": "https://boards.greenhouse.io/c3iot",
     "ats": "greenhouse",
     "board": "c3iot",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-caliberhealth",
-    "name": "Caliber Healthcare Solutions",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/caliberhealth",
-    "ats": "greenhouse",
-    "board": "caliberhealth",
     "discovered": true
   },
   {
@@ -36313,826 +36243,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-superset",
-    "name": "super{set} Hive Community",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/superset",
-    "ats": "greenhouse",
-    "board": "superset",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-supplyhouse",
-    "name": "SupplyHouse.com",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/supplyhouse",
-    "ats": "greenhouse",
-    "board": "supplyhouse",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-supportingstrategies",
-    "name": "Supporting Strategies",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/supportingstrategies",
-    "ats": "greenhouse",
-    "board": "supportingstrategies",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-supportingstrategies1",
-    "name": "Supporting Strategies Careers",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/supportingstrategies1",
-    "ats": "greenhouse",
-    "board": "supportingstrategies1",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-surefirecyber",
-    "name": "Surefire Cyber",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/surefirecyber",
-    "ats": "greenhouse",
-    "board": "surefirecyber",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sureify",
-    "name": "Sureify",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sureify",
-    "ats": "greenhouse",
-    "board": "sureify",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sustainabletalent",
-    "name": "Sustainable Talent",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sustainabletalent",
-    "ats": "greenhouse",
-    "board": "sustainabletalent",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-suvoda",
-    "name": "Suvoda",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/suvoda",
-    "ats": "greenhouse",
-    "board": "suvoda",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-svetness",
-    "name": "Svetness Personal Training",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/svetness",
-    "ats": "greenhouse",
-    "board": "svetness",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-swayable",
-    "name": "Swayable",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/swayable",
-    "ats": "greenhouse",
-    "board": "swayable",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sweetsecurity",
-    "name": "Sweet Security",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sweetsecurity",
-    "ats": "greenhouse",
-    "board": "sweetsecurity",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-swiftsolar",
-    "name": "Swift Solar",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/swiftsolar",
-    "ats": "greenhouse",
-    "board": "swiftsolar",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-swoogo",
-    "name": "Swoogo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/swoogo",
-    "ats": "greenhouse",
-    "board": "swoogo",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sylogist",
-    "name": "Sylogist",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sylogist",
-    "ats": "greenhouse",
-    "board": "sylogist",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-synack",
-    "name": "Synack",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/synack",
-    "ats": "greenhouse",
-    "board": "synack",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-synacksrt",
-    "name": "Synack SRT",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/synacksrt",
-    "ats": "greenhouse",
-    "board": "synacksrt",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-syndigo",
-    "name": "Syndigo",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/syndigo",
-    "ats": "greenhouse",
-    "board": "syndigo",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-syndio",
-    "name": "Syndio",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/syndio",
-    "ats": "greenhouse",
-    "board": "syndio",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-synerg",
-    "name": "Syner-G",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/synerg",
-    "ats": "greenhouse",
-    "board": "synerg",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-syskahennessy",
-    "name": "Syska Hennessy Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/syskahennessy",
-    "ats": "greenhouse",
-    "board": "syskahennessy",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-system",
-    "name": "System",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/system",
-    "ats": "greenhouse",
-    "board": "system",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-systemiq",
-    "name": "Systemiq",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/systemiq",
-    "ats": "greenhouse",
-    "board": "systemiq",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-systemstechnologyresearch",
-    "name": "STR",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/systemstechnologyresearch",
-    "ats": "greenhouse",
-    "board": "systemstechnologyresearch",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-t2systems",
-    "name": "T2 Systems",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/t2systems",
-    "ats": "greenhouse",
-    "board": "t2systems",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-taboola",
-    "name": "Taboola",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/taboola",
-    "ats": "greenhouse",
-    "board": "taboola",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tactacam",
-    "name": "Tactacam",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tactacam",
-    "ats": "greenhouse",
-    "board": "tactacam",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tactilemedical",
-    "name": "Tactile Medical",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tactilemedical",
-    "ats": "greenhouse",
-    "board": "tactilemedical",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tailorcare2023",
-    "name": "TailorCare",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tailorcare2023",
-    "ats": "greenhouse",
-    "board": "tailorcare2023",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tailscale",
-    "name": "Tailscale",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tailscale",
-    "ats": "greenhouse",
-    "board": "tailscale",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-takealotcom",
-    "name": "takealot.com",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/takealotcom",
-    "ats": "greenhouse",
-    "board": "takealotcom",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-takealotgroup",
-    "name": "Takealot Group",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/takealotgroup",
-    "ats": "greenhouse",
-    "board": "takealotgroup",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-takecommandhealth",
-    "name": "Take Command Health",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/takecommandhealth",
-    "ats": "greenhouse",
-    "board": "takecommandhealth",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-taketwo",
-    "name": "Take-Two Interactive Software, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/taketwo",
-    "ats": "greenhouse",
-    "board": "taketwo",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-talkdesk2",
-    "name": "Talkdesk",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/talkdesk2",
-    "ats": "greenhouse",
-    "board": "talkdesk2",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-talkspace",
-    "name": "Talkspace",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/talkspace",
-    "ats": "greenhouse",
-    "board": "talkspace",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-talkspacepsychiatry",
-    "name": "Talkspace Psychiatry",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/talkspacepsychiatry",
-    "ats": "greenhouse",
-    "board": "talkspacepsychiatry",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-talkspacetherapist",
-    "name": "Talkspace Therapy",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/talkspacetherapist",
-    "ats": "greenhouse",
-    "board": "talkspacetherapist",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tandemlaunch",
-    "name": "TandemLaunch",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tandemlaunch",
-    "ats": "greenhouse",
-    "board": "tandemlaunch",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tandemmoneylimited",
-    "name": "Tandem Bank",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tandemmoneylimited",
-    "ats": "greenhouse",
-    "board": "tandemmoneylimited",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tangogameworks",
-    "name": "Tango Gameworks",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tangogameworks",
-    "ats": "greenhouse",
-    "board": "tangogameworks",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tanium",
-    "name": "Tanium",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tanium",
-    "ats": "greenhouse",
-    "board": "tanium",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tanius",
-    "name": "Tanius Technology",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tanius",
-    "ats": "greenhouse",
-    "board": "tanius",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tarsusrx",
-    "name": "Tarsus Pharmaceuticals",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tarsusrx",
-    "ats": "greenhouse",
-    "board": "tarsusrx",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-taskrabbit",
-    "name": "Taskrabbit",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/taskrabbit",
-    "ats": "greenhouse",
-    "board": "taskrabbit",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tastylive",
-    "name": "tastylive",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tastylive",
-    "ats": "greenhouse",
-    "board": "tastylive",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tastytrade",
-    "name": "tastytrade",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tastytrade",
-    "ats": "greenhouse",
-    "board": "tastytrade",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tatari",
-    "name": "Tatari",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tatari",
-    "ats": "greenhouse",
-    "board": "tatari",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-taxbit",
-    "name": "Taxbit",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/taxbit",
-    "ats": "greenhouse",
-    "board": "taxbit",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-taxvalet",
-    "name": "TaxValet",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/taxvalet",
-    "ats": "greenhouse",
-    "board": "taxvalet",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teachforall",
-    "name": "Teach For All",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teachforall",
-    "ats": "greenhouse",
-    "board": "teachforall",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teachinglab",
-    "name": "Teaching Lab",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teachinglab",
-    "ats": "greenhouse",
-    "board": "teachinglab",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teachstone",
-    "name": "Teachstone",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teachstone",
-    "ats": "greenhouse",
-    "board": "teachstone",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teads",
-    "name": "Teads",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teads",
-    "ats": "greenhouse",
-    "board": "teads",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teads1",
-    "name": "Teads",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teads1",
-    "ats": "greenhouse",
-    "board": "teads1",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teamlfg",
-    "name": "teamLFG",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teamlfg",
-    "ats": "greenhouse",
-    "board": "teamlfg",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teampicnic",
-    "name": "Picnic",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teampicnic",
-    "ats": "greenhouse",
-    "board": "teampicnic",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teamrubicon",
-    "name": "Team Rubicon",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teamrubicon",
-    "ats": "greenhouse",
-    "board": "teamrubicon",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tebra",
-    "name": "Tebra",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tebra",
-    "ats": "greenhouse",
-    "board": "tebra",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teccweb",
-    "name": "Teccweb Solutions",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teccweb",
-    "ats": "greenhouse",
-    "board": "teccweb",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-techholding",
-    "name": "Tech Holding",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/techholding",
-    "ats": "greenhouse",
-    "board": "techholding",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-technergetics",
-    "name": "Technergetics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/technergetics",
-    "ats": "greenhouse",
-    "board": "technergetics",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-technicalassent",
-    "name": "Technical Assent",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/technicalassent",
-    "ats": "greenhouse",
-    "board": "technicalassent",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-technologyadvice",
-    "name": "TechnologyAdvice",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/technologyadvice",
-    "ats": "greenhouse",
-    "board": "technologyadvice",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-techstars",
-    "name": "Techstars",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/techstars",
-    "ats": "greenhouse",
-    "board": "techstars",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-techstars57",
-    "name": "Techstars",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/techstars57",
-    "ats": "greenhouse",
-    "board": "techstars57",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tecovas",
-    "name": "Tecovas",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tecovas",
-    "ats": "greenhouse",
-    "board": "tecovas",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tefron",
-    "name": "Tefron",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tefron",
-    "ats": "greenhouse",
-    "board": "tefron",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tegnainc",
-    "name": "TEGNA Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tegnainc",
-    "ats": "greenhouse",
-    "board": "tegnainc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tekmetric",
-    "name": "Tekmetric",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tekmetric",
-    "ats": "greenhouse",
-    "board": "tekmetric",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teletrackingtechnologiesinc",
-    "name": "TeleTracking Technologies, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teletrackingtechnologiesinc",
-    "ats": "greenhouse",
-    "board": "teletrackingtechnologiesinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-telixus",
-    "name": "Telix Pharmaceuticals (AMER)",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/telixus",
-    "ats": "greenhouse",
-    "board": "telixus",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tellius",
-    "name": "Tellius",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tellius",
-    "ats": "greenhouse",
-    "board": "tellius",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-telnyx54",
-    "name": "Telnyx",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/telnyx54",
-    "ats": "greenhouse",
-    "board": "telnyx54",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tenableinc",
-    "name": "Tenable, Inc.",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tenableinc",
-    "ats": "greenhouse",
-    "board": "tenableinc",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teneolinkedin",
-    "name": "Teneo external feed for LinkedIn",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teneolinkedin",
-    "ats": "greenhouse",
-    "board": "teneolinkedin",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tenon",
-    "name": "Tenon",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tenon",
-    "ats": "greenhouse",
-    "board": "tenon",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tensordyne",
-    "name": "Tensordyne",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tensordyne",
-    "ats": "greenhouse",
-    "board": "tensordyne",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-tenstorrent",
-    "name": "Tenstorrent",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/tenstorrent",
-    "ats": "greenhouse",
-    "board": "tenstorrent",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teracore",
-    "name": "Teracore",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teracore",
-    "ats": "greenhouse",
-    "board": "teracore",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-terakeet",
-    "name": "Terakeet",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/terakeet",
-    "ats": "greenhouse",
-    "board": "terakeet",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teravision",
-    "name": "Teravision Technologies",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teravision",
-    "ats": "greenhouse",
-    "board": "teravision",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-terniumrevenuecyclemanagement",
-    "name": "Ternium Revenue Cycle Management",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/terniumrevenuecyclemanagement",
-    "ats": "greenhouse",
-    "board": "terniumrevenuecyclemanagement",
-    "discovered": true
-  },
-  {
     "id": "ashby-cowboyspace",
     "name": "Cowboyspace",
     "category": "公开招聘企业",
@@ -37253,13 +36363,53 @@
     "discovered": true
   },
   {
-    "id": "lever-tenstorrent",
-    "name": "Tenstorrent",
+    "id": "greenhouse-goody",
+    "name": "Goody",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/tenstorrent",
+    "official": "https://boards.greenhouse.io/goody",
+    "ats": "greenhouse",
+    "board": "goody",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-watershed",
+    "name": "Watershed",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/watershed",
+    "ats": "greenhouse",
+    "board": "watershed",
+    "discovered": true
+  },
+  {
+    "id": "lever-bpmcpa",
+    "name": "Bpmcpa",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/bpmcpa",
     "ats": "lever",
-    "board": "tenstorrent",
+    "board": "bpmcpa",
+    "discovered": true
+  },
+  {
+    "id": "lever-laminarprojects",
+    "name": "Laminarprojects",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/laminarprojects",
+    "ats": "lever",
+    "board": "laminarprojects",
+    "discovered": true
+  },
+  {
+    "id": "lever-skyways",
+    "name": "Skyways",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/skyways",
+    "ats": "lever",
+    "board": "skyways",
     "discovered": true
   }
 ]
