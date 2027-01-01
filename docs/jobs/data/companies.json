@@ -4003,16 +4003,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-branchmetrics",
-    "name": "Branch Metrics",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/branchmetrics",
-    "ats": "greenhouse",
-    "board": "branchmetrics",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-brandnewschool",
     "name": "Brand New School",
     "category": "公开招聘企业",
@@ -30773,16 +30763,6 @@
     "discovered": true
   },
   {
-    "id": "lever-usasurveyjob",
-    "name": "Usasurveyjob",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/usasurveyjob",
-    "ats": "lever",
-    "board": "usasurveyjob",
-    "discovered": true
-  },
-  {
     "id": "lever-walkerconsultants",
     "name": "Walkerconsultants",
     "category": "公开招聘企业",
@@ -33503,18 +33483,8 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-method",
-    "name": "Method",
+    "name": "Method, a GlobalLogic company",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/method",
@@ -33524,7 +33494,7 @@
   },
   {
     "id": "greenhouse-radar",
-    "name": "Radar",
+    "name": "RADAR",
     "category": "公开招聘企业",
     "regions": "全球/中国待识别",
     "official": "https://boards.greenhouse.io/radar",
@@ -34100,16 +34070,6 @@
     "official": "https://boards.greenhouse.io/terakeet",
     "ats": "greenhouse",
     "board": "terakeet",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-teravision",
-    "name": "Teravision Technologies",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/teravision",
-    "ats": "greenhouse",
-    "board": "teravision",
     "discovered": true
   },
   {
@@ -35423,16 +35383,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
-    "discovered": true
-  },
-  {
     "id": "ashby-tavily",
     "name": "Tavily",
     "category": "公开招聘企业",
@@ -35490,6 +35440,56 @@
     "official": "https://jobs.lever.co/trace3",
     "ats": "lever",
     "board": "trace3",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-americanpublichealthassociation",
+    "name": "American Public Health Association",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/americanpublichealthassociation",
+    "ats": "greenhouse",
+    "board": "americanpublichealthassociation",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-amiralearning",
+    "name": "Amira Learning",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/amiralearning",
+    "ats": "greenhouse",
+    "board": "amiralearning",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-archer",
+    "name": "Archer",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/archer",
+    "ats": "greenhouse",
+    "board": "archer",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-profound",
+    "name": "Profound",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/profound",
+    "ats": "greenhouse",
+    "board": "profound",
+    "discovered": true
+  },
+  {
+    "id": "greenhouse-sunrise",
+    "name": "Sunrise",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://boards.greenhouse.io/sunrise",
+    "ats": "greenhouse",
+    "board": "sunrise",
     "discovered": true
   }
 ]
