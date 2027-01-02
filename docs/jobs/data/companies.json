@@ -28833,16 +28833,6 @@
     "discovered": true
   },
   {
-    "id": "lever-uvcyber",
-    "name": "Uvcyber",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/uvcyber",
-    "ats": "lever",
-    "board": "uvcyber",
-    "discovered": true
-  },
-  {
     "id": "greenhouse-objective",
     "name": "Objective",
     "category": "公开招聘企业",
@@ -30640,16 +30630,6 @@
     "official": "https://jobs.lever.co/ispace-inc",
     "ats": "lever",
     "board": "ispace-inc",
-    "discovered": true
-  },
-  {
-    "id": "lever-lifestance",
-    "name": "Lifestance",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://jobs.lever.co/lifestance",
-    "ats": "lever",
-    "board": "lifestance",
     "discovered": true
   },
   {
@@ -36003,36 +35983,6 @@
     "discovered": true
   },
   {
-    "id": "greenhouse-archer",
-    "name": "Archer",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/archer",
-    "ats": "greenhouse",
-    "board": "archer",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-profound",
-    "name": "Profound",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/profound",
-    "ats": "greenhouse",
-    "board": "profound",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-sunrise",
-    "name": "Sunrise",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/sunrise",
-    "ats": "greenhouse",
-    "board": "sunrise",
-    "discovered": true
-  },
-  {
     "id": "lever-cogentanalytics",
     "name": "Cogentanalytics",
     "category": "公开招聘企业",
@@ -36050,26 +36000,6 @@
     "official": "https://jobs.lever.co/pigment",
     "ats": "lever",
     "board": "pigment",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-goody",
-    "name": "Goody",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/goody",
-    "ats": "greenhouse",
-    "board": "goody",
-    "discovered": true
-  },
-  {
-    "id": "greenhouse-watershed",
-    "name": "Watershed",
-    "category": "公开招聘企业",
-    "regions": "全球/中国待识别",
-    "official": "https://boards.greenhouse.io/watershed",
-    "ats": "greenhouse",
-    "board": "watershed",
     "discovered": true
   },
   {
@@ -36190,6 +36120,66 @@
     "official": "https://boards.greenhouse.io/careportalinc",
     "ats": "greenhouse",
     "board": "careportalinc",
+    "discovered": true
+  },
+  {
+    "id": "lever-commoncause",
+    "name": "Commoncause",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/commoncause",
+    "ats": "lever",
+    "board": "commoncause",
+    "discovered": true
+  },
+  {
+    "id": "lever-crosscountry-consulting",
+    "name": "Crosscountry Consulting",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/crosscountry-consulting",
+    "ats": "lever",
+    "board": "crosscountry-consulting",
+    "discovered": true
+  },
+  {
+    "id": "lever-murgadoautomotive",
+    "name": "Murgadoautomotive",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/murgadoautomotive",
+    "ats": "lever",
+    "board": "murgadoautomotive",
+    "discovered": true
+  },
+  {
+    "id": "lever-penumbrainc",
+    "name": "Penumbrainc",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/penumbrainc",
+    "ats": "lever",
+    "board": "penumbrainc",
+    "discovered": true
+  },
+  {
+    "id": "lever-restaurant365",
+    "name": "Restaurant365",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/restaurant365",
+    "ats": "lever",
+    "board": "restaurant365",
+    "discovered": true
+  },
+  {
+    "id": "lever-woven-by-toyota",
+    "name": "Woven By Toyota",
+    "category": "公开招聘企业",
+    "regions": "全球/中国待识别",
+    "official": "https://jobs.lever.co/woven-by-toyota",
+    "ats": "lever",
+    "board": "woven-by-toyota",
     "discovered": true
   }
 ]
